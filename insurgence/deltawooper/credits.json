@@ -1,0 +1,38 @@
+{
+  "game": "pokemon",
+  "pokemon": "wooper",
+  "entries": [
+    {
+      "formAspects": [
+        "delta"
+      ],
+      "inheritsFrom": {
+        "pokemon": "wooper",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "PiitchyB"
+      },
+      "contributors": [
+        {
+          "login": "PiitchyB"
+        }
+      ],
+      "submittedAt": "2026-11-26T18:27:43.518Z",
+      "models": [
+        "insurgence/deltawooper/insurgence_deltawooper.geo.json"
+      ],
+      "animations": [
+        "insurgence/deltawooper/insurgence_deltawooper.animation.json"
+      ],
+      "textures": [
+        "insurgence/deltawooper/wooper_delta.png",
+        "insurgence/deltawooper/wooper_delta_alpha.png",
+        "insurgence/deltawooper/wooper_delta_emissive.png",
+        "insurgence/deltawooper/wooper_delta_shiny.png",
+        "insurgence/deltawooper/deltawooper.png"
+      ],
+      "sounds": []
+    }
+  ]
+}

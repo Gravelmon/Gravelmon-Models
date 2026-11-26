@@ -3,9 +3,14 @@
     "118_wooper_delta.json": "assets/cobblemon/bedrock/species/additional_forms/118_wooper_delta.json",
     "deltawooper.png": "assets/cobblemon/textures/pokemon/insurgence/deltawooper.png",
     "deltawooper_shiny.png": "assets/cobblemon/textures/pokemon/insurgence/deltawooper/deltawooper_shiny.png",
+    "insurgence_deltawooper.animation.json": "assets/cobblemon/bedrock/pokemon/animations/insurgence_deltawooper.animation.json",
     "insurgence_deltawooper.geo.json": "assets/cobblemon/bedrock/pokemon/models/insurgence_deltawooper.geo.json",
     "insurgence_deltawooper.json": "assets/cobblemon/bedrock/pokemon/posers/insurgence_deltawooper.json",
     "texture__deltawooper.png": "assets/cobblemon/textures/pokemon/insurgence/deltawooper/deltawooper.png",
-    "wooper_delta_cry.ogg": "assets/gravelmon/sounds/pokemon/insurgence/wooper_delta_cry.ogg"
+    "wooper_delta.png": "assets/cobblemon/textures/pokemon/insurgence/deltawooper/wooper_delta.png",
+    "wooper_delta_alpha.png": "assets/cobblemon/textures/pokemon/insurgence/deltawooper/wooper_delta_alpha.png",
+    "wooper_delta_cry.ogg": "assets/gravelmon/sounds/pokemon/insurgence/wooper_delta_cry.ogg",
+    "wooper_delta_emissive.png": "assets/cobblemon/textures/pokemon/insurgence/deltawooper/wooper_delta_emissive.png",
+    "wooper_delta_shiny.png": "assets/cobblemon/textures/pokemon/insurgence/deltawooper/wooper_delta_shiny.png"
   }
 }
