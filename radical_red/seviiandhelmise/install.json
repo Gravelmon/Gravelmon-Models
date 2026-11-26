@@ -1,6 +1,12 @@
 {
   "files": {
     "86_dhelmise_seviian.json": "assets/cobblemon/bedrock/species/additional_forms/86_dhelmise_seviian.json",
+    "radical_red_seviiandhelmise.animation.json": "assets/cobblemon/bedrock/pokemon/animations/radical_red_seviiandhelmise.animation.json",
+    "radical_red_seviiandhelmise.geo.json": "assets/cobblemon/bedrock/pokemon/models/radical_red_seviiandhelmise.geo.json",
+    "radical_red_seviiandhelmise.json": "assets/cobblemon/bedrock/pokemon/posers/radical_red_seviiandhelmise.json",
+    "radical_red_seviiandhelmise.png": "assets/cobblemon/textures/pokemon/radical_red/seviiandhelmise/radical_red_seviiandhelmise.png",
+    "radical_red_seviiandhelmise_alpha.png": "assets/cobblemon/textures/pokemon/radical_red/seviiandhelmise/radical_red_seviiandhelmise_alpha.png",
+    "radical_red_seviiandhelmise_shiny.png": "assets/cobblemon/textures/pokemon/radical_red/seviiandhelmise/radical_red_seviiandhelmise_shiny.png",
     "seviiandhelmise.png": "assets/cobblemon/textures/pokemon/radical_red/seviiandhelmise.png"
   }
 }
