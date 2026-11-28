@@ -1,15 +1,29 @@
 {
   "species": "cobblemon:tyrunt",
-  "order": 173,
+  "order": 164,
   "variations": [
     {
       "aspects": [
         "epoch"
       ],
-      "model": "cobblemon:cutout_gravelmon_62_by_49.geo",
-      "poser": "cobblemon:cutout_gravelmon_62_by_49",
-      "texture": "cobblemon:textures/pokemon/soulstones/epochtyrunt.png",
+      "poser": "cobblemon:soulstones_epochtyrunt",
+      "model": "cobblemon:soulstones_epochtyrunt.geo",
+      "texture": "cobblemon:textures/pokemon/soulstones/epochtyrunt/epochtyrunt.png",
       "layers": [
+        {
+          "name": "flame",
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/soulstones/epochtyrunt/flame/flame1.png",
+              "cobblemon:textures/pokemon/soulstones/epochtyrunt/flame/flame2.png",
+              "cobblemon:textures/pokemon/soulstones/epochtyrunt/flame/flame3.png",
+              "cobblemon:textures/pokemon/soulstones/epochtyrunt/flame/flame4.png"
+            ],
+            "fps": 8,
+            "loop": true
+          },
+          "emissive": true
+        },
         {
           "name": "emissive"
         },
@@ -26,13 +40,46 @@
           "name": "emissive2"
         },
         {
-          "name": "flame"
-        },
-        {
           "name": "glow"
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "epoch"
+      ],
+      "texture": "cobblemon:textures/pokemon/soulstones/epochtyrunt/epochtyrunt_shiny.png",
+      "layers": [
+        {
+          "name": "flame",
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/soulstones/epochtyrunt/flame/flame1_shiny.png",
+              "cobblemon:textures/pokemon/soulstones/epochtyrunt/flame/flame2_shiny.png",
+              "cobblemon:textures/pokemon/soulstones/epochtyrunt/flame/flame3_shiny.png",
+              "cobblemon:textures/pokemon/soulstones/epochtyrunt/flame/flame4_shiny.png"
+            ],
+            "fps": 8,
+            "loop": true
+          },
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "epoch"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochtyrunt/epochtyrunt_alpha.png",
+          "emissive": true
         }
       ]
     }
