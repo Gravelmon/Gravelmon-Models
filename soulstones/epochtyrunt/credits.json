@@ -1,0 +1,47 @@
+{
+  "game": "pokemon",
+  "pokemon": "tyrunt",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "tyrunt",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "lapislizuli"
+      },
+      "contributors": [
+        {
+          "login": "lapislizuli"
+        }
+      ],
+      "pullRequestNumber": 100091,
+      "submittedAt": "2026-12-03T06:34:27.324Z",
+      "models": [
+        "soulstones/epochtyrunt/soulstones_epochtyrunt.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochtyrunt/soulstones_epochtyrunt.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochtyrunt/texture__epochtyrunt.png",
+        "soulstones/epochtyrunt/epochtyrunt_alpha.png",
+        "soulstones/epochtyrunt/epochtyrunt_preview.png",
+        "soulstones/epochtyrunt/epochtyrunt_shiny.png",
+        "soulstones/epochtyrunt/flame__flame1.png",
+        "soulstones/epochtyrunt/flame__flame1_shiny.png",
+        "soulstones/epochtyrunt/flame__flame2.png",
+        "soulstones/epochtyrunt/flame__flame2_shiny.png",
+        "soulstones/epochtyrunt/flame__flame3.png",
+        "soulstones/epochtyrunt/flame__flame3_shiny.png",
+        "soulstones/epochtyrunt/flame__flame4.png",
+        "soulstones/epochtyrunt/flame__flame4_shiny.png",
+        "soulstones/epochtyrunt/epochtyrunt.png"
+      ],
+      "sounds": []
+    }
+  ]
+}

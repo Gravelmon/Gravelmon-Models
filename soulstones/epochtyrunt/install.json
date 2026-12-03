@@ -1,6 +1,21 @@
 {
   "files": {
     "164_tyrunt_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_tyrunt_epoch.json",
-    "epochtyrunt.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt.png"
+    "epochtyrunt.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt.png",
+    "epochtyrunt_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/epochtyrunt_alpha.png",
+    "epochtyrunt_preview.png": "assets/cobblemon/epochtyrunt_preview.png",
+    "epochtyrunt_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/epochtyrunt_shiny.png",
+    "flame__flame1.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/flame/flame1.png",
+    "flame__flame1_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/flame/flame1_shiny.png",
+    "flame__flame2.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/flame/flame2.png",
+    "flame__flame2_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/flame/flame2_shiny.png",
+    "flame__flame3.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/flame/flame3.png",
+    "flame__flame3_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/flame/flame3_shiny.png",
+    "flame__flame4.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/flame/flame4.png",
+    "flame__flame4_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/flame/flame4_shiny.png",
+    "soulstones_epochtyrunt.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochtyrunt.animation.json",
+    "soulstones_epochtyrunt.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochtyrunt.geo.json",
+    "soulstones_epochtyrunt.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochtyrunt.json",
+    "texture__epochtyrunt.png": "assets/cobblemon/textures/pokemon/soulstones/epochtyrunt/epochtyrunt.png"
   }
 }
