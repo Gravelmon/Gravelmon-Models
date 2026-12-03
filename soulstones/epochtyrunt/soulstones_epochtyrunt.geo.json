@@ -690,197 +690,119 @@
             -0.5,
             -5.5,
             -7
-          ]
-        },
-        {
-          "name": "feather_top_right",
-          "parent": "feather_ring",
-          "pivot": [
-            0.2,
-            15.5,
-            -10
-          ],
-          "rotation": [
-            -20,
-            0,
-            -25
           ],
           "cubes": [
             {
               "origin": [
-                -4.8,
-                15,
-                -10
+                -4.95,
+                14,
+                -9.25
               ],
               "size": [
-                5,
+                10,
                 7,
                 0
               ],
+              "pivot": [
+                -0.45,
+                14.5,
+                -9.25
+              ],
+              "rotation": [
+                -7.5,
+                0,
+                0
+              ],
               "uv": [
-                118,
-                40
+                108,
+                39
               ]
-            }
-          ]
-        },
-        {
-          "name": "feather_top_left",
-          "parent": "feather_ring",
-          "pivot": [
-            -0.2,
-            15.5,
-            -10
-          ],
-          "rotation": [
-            -20,
-            0,
-            25
-          ],
-          "cubes": [
+            },
             {
               "origin": [
-                -0.2,
-                15,
-                -10
+                4.05,
+                11.75,
+                -9.25
               ],
               "size": [
-                5,
+                4,
                 7,
                 0
               ],
+              "pivot": [
+                4.3,
+                12.25,
+                -9.25
+              ],
+              "rotation": [
+                -5,
+                0,
+                0
+              ],
               "uv": [
-                118,
-                47
+                120,
+                46
               ]
-            }
-          ]
-        },
-        {
-          "name": "feather_middle_right",
-          "parent": "feather_ring",
-          "pivot": [
-            -4,
-            9.5,
-            -9.9
-          ],
-          "rotation": [
-            5,
-            15,
-            25
-          ],
-          "cubes": [
+            },
             {
               "origin": [
-                -10,
-                9.5,
-                -9.9
+                3.8,
+                6.75,
+                -9.25
               ],
               "size": [
-                6,
+                3,
                 5,
                 0
               ],
               "uv": [
-                116,
-                59
+                122,
+                53
               ]
-            }
-          ]
-        },
-        {
-          "name": "feather_middle_left",
-          "parent": "feather_ring",
-          "pivot": [
-            4,
-            9.5,
-            -9.9
-          ],
-          "rotation": [
-            5,
-            -15,
-            -25
-          ],
-          "cubes": [
+            },
             {
               "origin": [
-                4,
-                9.5,
-                -9.9
+                -7.2,
+                6.75,
+                -9.25
               ],
               "size": [
-                6,
+                3,
                 5,
                 0
               ],
               "uv": [
-                116,
-                54
-              ]
-            }
-          ]
-        },
-        {
-          "name": "feather_bottom_right",
-          "parent": "feather_ring",
-          "pivot": [
-            -4,
-            7.1,
-            -9.8
-          ],
-          "rotation": [
-            4,
-            15,
-            0
-          ],
-          "cubes": [
+                122,
+                53
+              ],
+              "mirror": true
+            },
             {
               "origin": [
-                -8,
-                7.1,
-                -9.8
+                -7.925,
+                11.75,
+                -9.25
               ],
               "size": [
                 4,
-                3,
+                7,
+                0
+              ],
+              "pivot": [
+                -3.925,
+                13.25,
+                -9.25
+              ],
+              "rotation": [
+                -5,
+                0,
                 0
               ],
               "uv": [
-                119,
-                34
-              ]
-            }
-          ]
-        },
-        {
-          "name": "feather_bottom_left",
-          "parent": "feather_ring",
-          "pivot": [
-            4,
-            7.1,
-            -9.8
-          ],
-          "rotation": [
-            4,
-            -15,
-            0
-          ],
-          "cubes": [
-            {
-              "origin": [
-                4,
-                7.1,
-                -9.8
+                120,
+                46
               ],
-              "size": [
-                4,
-                3,
-                0
-              ],
-              "uv": [
-                119,
-                37
-              ]
+              "mirror": true
             }
           ]
         },

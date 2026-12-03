@@ -932,48 +932,6 @@
             ]
           }
         },
-        "feather_top_right": {
-          "rotation": [
-            "-8*math.sin(q.anim_time*90*4+70)",
-            0,
-            "-4*math.sin(q.anim_time*90*2+150)"
-          ]
-        },
-        "feather_top_left": {
-          "rotation": [
-            "-8*math.sin(q.anim_time*90*4+70)",
-            0,
-            "-4*math.sin(q.anim_time*90*2+150)"
-          ]
-        },
-        "feather_middle_right": {
-          "rotation": [
-            0,
-            "8*math.sin(q.anim_time*90*4+70)",
-            "-2*math.sin(q.anim_time*90*2+150)"
-          ]
-        },
-        "feather_middle_left": {
-          "rotation": [
-            0,
-            "-8*math.sin(q.anim_time*90*4+70)",
-            "-2*math.sin(q.anim_time*90*2+150)"
-          ]
-        },
-        "feather_bottom_right": {
-          "rotation": [
-            0,
-            "-13.5-8*math.sin(q.anim_time*90*2+70)",
-            "-4*math.sin(q.anim_time*90*2+150)"
-          ]
-        },
-        "feather_bottom_left": {
-          "rotation": [
-            0,
-            "13.5-8*math.sin(q.anim_time*90*2+70)",
-            "-4*math.sin(q.anim_time*90*2+150)"
-          ]
-        },
         "leg_right3": {
           "rotation": {
             "0.0": [
@@ -1604,48 +1562,6 @@
             "23.5+4*math.sin(q.anim_time*90*2-120)",
             0,
             0
-          ]
-        },
-        "feather_top_right": {
-          "rotation": [
-            0,
-            0,
-            "-4*math.cos(q.anim_time*90*1-160)"
-          ]
-        },
-        "feather_top_left": {
-          "rotation": [
-            0,
-            0,
-            "-4*math.cos(q.anim_time*90*1-160)"
-          ]
-        },
-        "feather_middle_right": {
-          "rotation": [
-            0,
-            0,
-            "-4*math.cos(q.anim_time*90*1-160)"
-          ]
-        },
-        "feather_middle_left": {
-          "rotation": [
-            0,
-            0,
-            "-4*math.cos(q.anim_time*90*1-160)"
-          ]
-        },
-        "feather_bottom_right": {
-          "rotation": [
-            0,
-            0,
-            "-4*math.cos(q.anim_time*90*1-160)"
-          ]
-        },
-        "feather_bottom_left": {
-          "rotation": [
-            0,
-            0,
-            "-4*math.cos(q.anim_time*90*1-160)"
           ]
         },
         "leg_right3": {
