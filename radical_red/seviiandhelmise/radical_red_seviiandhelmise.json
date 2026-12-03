@@ -1,0 +1,134 @@
+{
+  "portraitScale": 0.59,
+  "portraitTranslation": [
+    -0.01,
+    1.96,
+    0
+  ],
+  "profileScale": 0.28,
+  "profileTranslation": [
+    -0.1,
+    1.43,
+    0
+  ],
+  "rootBone": "dhelmise",
+  "firstPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.45,
+      -0.4
+    ]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.4,
+      0
+    ],
+    "seat_1_reverse": [
+      0,
+      0.4,
+      0
+    ]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [
+      0,
+      0.4,
+      0
+    ],
+    "seat_1_reverse": [
+      0,
+      0.4,
+      0
+    ]
+  },
+  "poses": {
+    "jump": {
+      "condition": "q.in_air",
+      "poseTypes": [
+        "stand",
+        "walk"
+      ],
+      "animations": [
+        "q.bedrock('radical_red_seviiandhelmise', 'water_swim')"
+      ],
+      "transformTicks": 3,
+      "transformToTicks": 3
+    },
+    "standing": {
+      "isTouchingWater": false,
+      "poseTypes": [
+        "stand",
+        "none",
+        "portrait",
+        "profile"
+      ],
+      "animations": [
+        "q.bedrock('radical_red_seviiandhelmise', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "isTouchingWater": false,
+      "poseTypes": [
+        "walk"
+      ],
+      "animations": [
+        "q.bedrock('radical_red_seviiandhelmise', 'ground_walk')"
+      ]
+    },
+    "surface-floating": {
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "poseTypes": [
+        "stand",
+        "float"
+      ],
+      "animations": [
+        "q.bedrock('radical_red_seviiandhelmise', 'water_idle')"
+      ]
+    },
+    "surface-swimming": {
+      "isTouchingWater": true,
+      "isUnderWater": false,
+      "poseTypes": [
+        "walk",
+        "swim"
+      ],
+      "animations": [
+        "q.bedrock('radical_red_seviiandhelmise', 'water_swim')"
+      ]
+    },
+    "floating": {
+      "isTouchingWater": true,
+      "isUnderWater": true,
+      "poseTypes": [
+        "float"
+      ],
+      "animations": [
+        "q.bedrock('radical_red_seviiandhelmise', 'water_idle')"
+      ]
+    },
+    "swimming": {
+      "isTouchingWater": true,
+      "isUnderWater": true,
+      "poseTypes": [
+        "swim"
+      ],
+      "animations": [
+        "q.bedrock('radical_red_seviiandhelmise', 'water_swim')"
+      ]
+    },
+    "sleeping": {
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('radical_red_seviiandhelmise', 'sleep')"
+      ]
+    }
+  },
+  "animations": {
+    "faint": "q.bedrock_primary('radical_red_seviiandhelmise', 'faint', q.curve('one'))"
+  }
+}

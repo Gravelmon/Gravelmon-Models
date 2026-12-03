@@ -1,0 +1,37 @@
+{
+  "game": "pokemon",
+  "pokemon": "dhelmise",
+  "entries": [
+    {
+      "formAspects": [
+        "seviian"
+      ],
+      "inheritsFrom": {
+        "pokemon": "dhelmise",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "elpgeon"
+      },
+      "contributors": [
+        {
+          "login": "elpgeon"
+        }
+      ],
+      "submittedAt": "2026-11-26T19:27:57.817Z",
+      "models": [
+        "radical_red/seviiandhelmise/radical_red_seviiandhelmise.geo.json"
+      ],
+      "animations": [
+        "radical_red/seviiandhelmise/radical_red_seviiandhelmise.animation.json"
+      ],
+      "textures": [
+        "radical_red/seviiandhelmise/radical_red_seviiandhelmise.png",
+        "radical_red/seviiandhelmise/radical_red_seviiandhelmise_alpha.png",
+        "radical_red/seviiandhelmise/radical_red_seviiandhelmise_shiny.png",
+        "radical_red/seviiandhelmise/seviiandhelmise.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
