@@ -6,7 +6,7 @@
         "identifier": "geometry.soulstones_epochnoctowl",
         "texture_width": 128,
         "texture_height": 128,
-        "visible_bounds_width": 4,
+        "visible_bounds_width": 6,
         "visible_bounds_height": 4.5,
         "visible_bounds_offset": [
           0,
@@ -1162,18 +1162,18 @@
           "cubes": [
             {
               "origin": [
-                -3.35886,
-                35.65022,
+                -3.50886,
+                35.577,
                 -5
               ],
               "size": [
-                1.75,
-                1.75,
+                2,
+                2,
                 0
               ],
               "pivot": [
-                -2.48386,
-                36.52522,
+                -2.50886,
+                36.577,
                 -5
               ],
               "rotation": [
