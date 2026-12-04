@@ -13,7 +13,7 @@
   ],
   "rootBone": "hoothoot",
   "poses": {
-    "pose": {
+    "sleep": {
       "poseTypes": [
         "sleep"
       ],
@@ -23,10 +23,12 @@
     },
     "stand": {
       "isBattle": false,
-      "condition": "{ !it.isBattling }",
+      "condition": "!q.in_battle",
       "poseTypes": [
         "profile",
-        "portrait"
+        "portrait",
+        "stand",
+        "none"
       ],
       "quirks": [
         "q.bedrock_quirk('soulstones_epochhoothoot', 'blink')",
@@ -38,7 +40,10 @@
       "transformTicks": 10
     },
     "hover": {
-      "poseTypes": [],
+      "condition": "q.in_air",
+      "poseTypes": [
+        "hover"
+      ],
       "quirks": [
         "q.bedrock_quirk('soulstones_epochhoothoot', 'blink')"
       ],
@@ -47,6 +52,7 @@
       ]
     },
     "fly": {
+      "condition": "q.is_flying",
       "poseTypes": [
         "swim",
         "fly"
@@ -59,7 +65,10 @@
       ]
     },
     "walk": {
-      "poseTypes": [],
+      "condition": "q.is_moving",
+      "poseTypes": [
+        "walk"
+      ],
       "quirks": [
         "q.bedrock_quirk('soulstones_epochhoothoot', 'blink')"
       ],
@@ -70,11 +79,11 @@
     },
     "battle_idle": {
       "isBattle": true,
-      "condition": "{ it.isBattling }",
+      "condition": "q.in_battle",
       "poseTypes": [
         "stand",
-        "float",
-        "hover"
+        "hover",
+        "float"
       ],
       "quirks": [
         "q.bedrock_quirk('soulstones_epochhoothoot', 'blink')",
@@ -84,30 +93,6 @@
         "q.bedrock('soulstones_epochhoothoot', 'battle_idle')"
       ],
       "transformTicks": 10
-    },
-    "standing": {
-      "isBattle": false,
-      "poseTypes": [
-        "none"
-      ],
-      "quirks": [
-        "q.bedrock_quirk('soulstones_epochhoothoot', 'blink')"
-      ],
-      "animations": [
-        "q.bedrock('soulstones_epochhoothoot', 'ground_idle')"
-      ]
-    },
-    "walking": {
-      "condition": "!q.is_sprinting",
-      "poseTypes": [
-        "walk"
-      ],
-      "quirks": [
-        "q.bedrock_quirk('soulstones_epochhoothoot', 'blink')"
-      ],
-      "animations": [
-        "q.bedrock('soulstones_epochhoothoot', 'ground_walk')"
-      ]
     }
   },
   "animations": {
