@@ -1,14 +1,14 @@
 {
-  "portraitScale": 1.6,
+  "portraitScale": 2.5,
   "portraitTranslation": [
-    -0.3,
-    -0.6,
+    -0.9,
+    -1.7,
     0
   ],
-  "profileScale": 0.85,
+  "profileScale": 0.9,
   "profileTranslation": [
     0,
-    0.4,
+    0.3,
     0
   ],
   "rootBone": "wroomtoise",
