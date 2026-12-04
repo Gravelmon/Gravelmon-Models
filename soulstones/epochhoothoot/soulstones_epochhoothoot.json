@@ -21,13 +21,14 @@
         "q.bedrock('soulstones_epochhoothoot', 'sleep')"
       ]
     },
-    "standing": {
+    "stand": {
       "isBattle": false,
-      "condition": "{ !it.isBattling }",
+      "condition": "!q.in_battle",
       "poseTypes": [
         "profile",
         "portrait",
-        "stand"
+        "stand",
+        "none"
       ],
       "quirks": [
         "q.bedrock_quirk('soulstones_epochhoothoot', 'blink', 8, 30, 1)",
@@ -39,7 +40,10 @@
       "transformTicks": 10
     },
     "hover": {
-      "poseTypes": [],
+      "condition": "q.in_air",
+      "poseTypes": [
+        "hover"
+      ],
       "quirks": [
         "q.bedrock_quirk('soulstones_epochhoothoot', 'blink', 8, 30, 1)"
       ],
@@ -47,7 +51,8 @@
         "q.bedrock('soulstones_epochhoothoot', 'air_idle')"
       ]
     },
-    "flying": {
+    "fly": {
+      "condition": "q.is_flying",
       "poseTypes": [
         "swim",
         "fly"
@@ -59,10 +64,8 @@
         "q.bedrock('soulstones_epochhoothoot', 'air_fly')"
       ]
     },
-    "walking": {
-      "poseTypes": [
-        "walk"
-      ],
+    "walk": {
+      "poseTypes": [],
       "quirks": [
         "q.bedrock_quirk('soulstones_epochhoothoot', 'blink')"
       ],
@@ -73,7 +76,7 @@
     },
     "battle_idle": {
       "isBattle": true,
-      "condition": "{ it.isBattling }",
+      "condition": "q.in_battle",
       "poseTypes": [
         "stand",
         "float",
@@ -87,19 +90,6 @@
         "q.bedrock('soulstones_epochhoothoot', 'battle_idle')"
       ],
       "transformTicks": 10
-    },
-    "running": {
-      "condition": "q.is_sprinting",
-      "poseTypes": [
-        "walk",
-        "none"
-      ],
-      "quirks": [
-        "q.bedrock_quirk('soulstones_epochhoothoot', 'blink')"
-      ],
-      "animations": [
-        "q.bedrock('soulstones_epochhoothoot', 'ground_walk')"
-      ]
     }
   },
   "animations": {
