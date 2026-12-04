@@ -5,7 +5,7 @@
     1.05,
     0
   ],
-  "profileScale": 0.54,
+  "profileScale": 0.52,
   "profileTranslation": [
     0,
     0.91,
@@ -42,6 +42,7 @@
     },
     "battle-standing": {
       "isBattle": true,
+      "condition": "q.in_battle",
       "poseTypes": [
         "stand",
         "portrait",

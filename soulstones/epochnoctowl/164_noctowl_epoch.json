@@ -46,7 +46,6 @@
       "texture": "cobblemon:textures/pokemon/soulstones/epochnoctowl/epochnoctowl_shiny.png",
       "layers": [
         {
-          "name": "emissive",
           "texture": "cobblemon:textures/pokemon/soulstones/epochnoctowl/epochnoctowl_shiny_emissive.png",
           "emissive": true
         }
