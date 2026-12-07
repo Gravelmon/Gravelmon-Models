@@ -1,6 +1,13 @@
 {
   "files": {
     "24_qwilfish_hoennian.json": "assets/cobblemon/bedrock/species/additional_forms/24_qwilfish_hoennian.json",
+    "blazing_emerald_hoennianqwilfish.animation.json": "assets/cobblemon/bedrock/pokemon/animations/blazing_emerald_hoennianqwilfish.animation.json",
+    "blazing_emerald_hoennianqwilfish.geo.json": "assets/cobblemon/bedrock/pokemon/models/blazing_emerald_hoennianqwilfish.geo.json",
+    "blazing_emerald_hoennianqwilfish.json": "assets/cobblemon/bedrock/pokemon/posers/blazing_emerald_hoennianqwilfish.json",
+    "hoennian_qwilfish.png": "assets/cobblemon/textures/pokemon/blazing_emerald/hoennianqwilfish/hoennian_qwilfish.png",
+    "hoennian_qwilfish_alpha.png": "assets/cobblemon/textures/pokemon/blazing_emerald/hoennianqwilfish/hoennian_qwilfish_alpha.png",
+    "hoennian_qwilfish_cap.png": "assets/cobblemon/hoennian_qwilfish_cap.png",
+    "hoennian_qwilfish_shiny.png": "assets/cobblemon/textures/pokemon/blazing_emerald/hoennianqwilfish/hoennian_qwilfish_shiny.png",
     "hoennianqwilfish.png": "assets/cobblemon/textures/pokemon/blazing_emerald/hoennianqwilfish.png",
     "qwilfish_hoennian_cry.ogg": "assets/gravelmon/sounds/pokemon/blazing_emerald/qwilfish_hoennian_cry.ogg"
   }

@@ -1,0 +1,38 @@
+{
+  "game": "pokemon",
+  "pokemon": "qwilfish",
+  "entries": [
+    {
+      "formAspects": [
+        "hoennian"
+      ],
+      "inheritsFrom": {
+        "pokemon": "qwilfish",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "Ivan0519"
+      },
+      "contributors": [
+        {
+          "login": "Ivan0519"
+        }
+      ],
+      "submittedAt": "2026-12-07T19:45:23.257Z",
+      "models": [
+        "blazing_emerald/hoennianqwilfish/blazing_emerald_hoennianqwilfish.geo.json"
+      ],
+      "animations": [
+        "blazing_emerald/hoennianqwilfish/blazing_emerald_hoennianqwilfish.animation.json"
+      ],
+      "textures": [
+        "blazing_emerald/hoennianqwilfish/hoennian_qwilfish.png",
+        "blazing_emerald/hoennianqwilfish/hoennian_qwilfish_alpha.png",
+        "blazing_emerald/hoennianqwilfish/hoennian_qwilfish_cap.png",
+        "blazing_emerald/hoennianqwilfish/hoennian_qwilfish_shiny.png",
+        "blazing_emerald/hoennianqwilfish/hoennianqwilfish.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
