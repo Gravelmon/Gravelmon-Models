@@ -11,7 +11,8 @@
           "login": "AetherAsterisk"
         }
       ],
-      "submittedAt": "2026-12-12T19:03:19.560Z",
+      "pullRequestNumber": 100097,
+      "submittedAt": "2026-12-12T19:30:28.125Z",
       "models": [
         "enjin/waddlur/enjin_waddlur.geo.json"
       ],

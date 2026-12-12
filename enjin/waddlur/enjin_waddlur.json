@@ -1,14 +1,14 @@
 {
-  "portraitScale": 1.5,
+  "portraitScale": 2,
   "portraitTranslation": [
     0,
-    -0.33,
+    -1.125,
     0
   ],
   "profileScale": 1,
   "profileTranslation": [
     0,
-    0.25,
+    0.3,
     0
   ],
   "rootBone": "waddlur",

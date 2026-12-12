@@ -3,9 +3,7 @@
   "order": 0,
   "variations": [
     {
-      "aspects": [
-        "alpha_eyes"
-      ],
+      "aspects": [],
       "poser": "cobblemon:enjin_waddlur",
       "model": "cobblemon:enjin_waddlur.geo",
       "texture": "cobblemon:textures/pokemon/enjin/waddlur/waddlur.png",
