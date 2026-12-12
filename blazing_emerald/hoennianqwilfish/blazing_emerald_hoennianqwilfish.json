@@ -1,0 +1,56 @@
+{
+  "portraitScale": 2.12,
+  "portraitTranslation": [
+    -0.26,
+    -1.56,
+    0
+  ],
+  "profileScale": 0.84,
+  "profileTranslation": [
+    -0.11,
+    0.28,
+    0
+  ],
+  "headBone": "body",
+  "rootBone": "qwilfish",
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "stand",
+        "float",
+        "hover",
+        "profile",
+        "portrait",
+        "none"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('blazing_emerald_hoennianqwilfish', 'blink')"
+      ],
+      "animations": [
+        "q.bedrock('blazing_emerald_hoennianqwilfish', 'ground_idle')"
+      ]
+    },
+    "walk": {
+      "poseTypes": [
+        "walk",
+        "swim",
+        "fly"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('blazing_emerald_hoennianqwilfish', 'blink')"
+      ],
+      "animations": [
+        "q.bedrock('blazing_emerald_hoennianqwilfish', 'ground_walk')",
+        "WaveAnimation(\n                    waveFunction = sineFunction(\n                        period = 8F,\n                        amplitude = 0.4F\n                    ),\n                    basedOnLimbSwing = true,\n                    oscillationsScalar = 8F,\n                    head = head,\n                    rotationAxis = ModelPartTransformation.Y_AXIS,\n                    motionAxis = ModelPartTransformation.X_AXIS,\n                    headLength = 0.1F,\n                    segments = arrayOf(\n                        wtail\n                    )\n                )"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('blazing_emerald_hoennianqwilfish', 'sleep')"
+      ]
+    }
+  }
+}
