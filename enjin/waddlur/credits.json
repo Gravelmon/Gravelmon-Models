@@ -1,0 +1,30 @@
+{
+  "game": "enjin",
+  "pokemon": "waddlur",
+  "entries": [
+    {
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-12T19:03:19.560Z",
+      "models": [
+        "enjin/waddlur/enjin_waddlur.geo.json"
+      ],
+      "animations": [
+        "enjin/waddlur/enjin_waddlur.animation.json"
+      ],
+      "textures": [
+        "enjin/waddlur/texture__waddlur.png",
+        "enjin/waddlur/waddlur_alpha.png",
+        "enjin/waddlur/waddlur_shiny.png",
+        "enjin/waddlur/waddlur.png"
+      ],
+      "sounds": []
+    }
+  ]
+}

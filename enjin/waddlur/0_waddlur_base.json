@@ -3,10 +3,12 @@
   "order": 0,
   "variations": [
     {
-      "aspects": [],
-      "model": "cobblemon:cutout_gravelmon_24_by_20.geo",
-      "poser": "cobblemon:cutout_gravelmon_24_by_20",
-      "texture": "cobblemon:textures/pokemon/enjin/waddlur.png",
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "poser": "cobblemon:enjin_waddlur",
+      "model": "cobblemon:enjin_waddlur.geo",
+      "texture": "cobblemon:textures/pokemon/enjin/waddlur/waddlur.png",
       "layers": [
         {
           "name": "emissive"
@@ -31,6 +33,24 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/enjin/waddlur/waddlur_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/enjin/waddlur/waddlur_alpha.png",
+          "emissive": true
         }
       ]
     }
