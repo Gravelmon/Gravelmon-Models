@@ -81,25 +81,52 @@
           "name": "eye_left",
           "parent": "eyes",
           "pivot": [
-            -0.5,
-            16.2,
-            -2
+            2.5,
+            16,
+            -5
           ],
           "cubes": [
             {
               "origin": [
-                0.75,
-                14.5,
+                2,
+                15.5,
                 -5.01
               ],
               "size": [
-                4,
-                4,
+                1,
+                1,
                 0
               ],
               "uv": [
-                52,
-                41
+                53,
+                27
+              ]
+            }
+          ]
+        },
+        {
+          "name": "eyelid_left",
+          "parent": "eye_left",
+          "pivot": [
+            2.5,
+            16,
+            -5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1,
+                15.5,
+                -4.99
+              ],
+              "size": [
+                3,
+                2,
+                0
+              ],
+              "uv": [
+                62,
+                26
               ]
             }
           ]
@@ -108,13 +135,13 @@
           "name": "locator_eye_left",
           "parent": "eye_left",
           "pivot": [
-            0.5,
-            16.2,
-            -1.51
+            2.5,
+            16,
+            -5
           ],
           "locators": {
             "eye1": [
-              -2.2,
+              2.5,
               16,
               -5
             ]
@@ -124,25 +151,52 @@
           "name": "eye_right",
           "parent": "eyes",
           "pivot": [
-            0.5,
-            16.2,
-            -2
+            -2.5,
+            16,
+            -5
           ],
           "cubes": [
             {
               "origin": [
-                -4.75,
-                14.5,
+                -3,
+                15.5,
                 -5.01
               ],
               "size": [
-                4,
-                4,
+                1,
+                1,
                 0
               ],
               "uv": [
-                0,
-                53
+                53,
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "name": "eyelid_right",
+          "parent": "eye_right",
+          "pivot": [
+            -2.5,
+            16,
+            -5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                15.5,
+                -4.99
+              ],
+              "size": [
+                3,
+                2,
+                0
+              ],
+              "uv": [
+                62,
+                29
               ]
             }
           ]
@@ -151,17 +205,71 @@
           "name": "locator_eye_right",
           "parent": "eye_right",
           "pivot": [
-            0.5,
-            16.2,
-            -1.51
+            -2.5,
+            16,
+            -5
           ],
           "locators": {
             "eye2": [
-              2.2,
+              -2.5,
               16,
               -5
             ]
           }
+        },
+        {
+          "name": "eyebrow_left",
+          "parent": "eyes",
+          "pivot": [
+            2.5,
+            17,
+            -5.01
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1,
+                16.5,
+                -5.01
+              ],
+              "size": [
+                4,
+                2,
+                0
+              ],
+              "uv": [
+                39,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "eyebrow_right",
+          "parent": "eyes",
+          "pivot": [
+            -2.5,
+            17,
+            -5.01
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                16.5,
+                -5.01
+              ],
+              "size": [
+                4,
+                2,
+                0
+              ],
+              "uv": [
+                39,
+                6
+              ]
+            }
+          ]
         },
         {
           "name": "locator_special",
@@ -224,8 +332,8 @@
           "name": "ear_right",
           "parent": "ears",
           "pivot": [
-            0,
-            19,
+            -3,
+            20,
             -0.5
           ],
           "cubes": [
@@ -242,7 +350,7 @@
               ],
               "uv": [
                 24,
-                45
+                46
               ]
             },
             {
@@ -258,7 +366,7 @@
               ],
               "uv": [
                 48,
-                45
+                46
               ]
             },
             {
@@ -283,8 +391,8 @@
           "name": "ear_left",
           "parent": "ears",
           "pivot": [
-            0,
-            19,
+            3,
+            20,
             -0.5
           ],
           "cubes": [
@@ -301,7 +409,7 @@
               ],
               "uv": [
                 0,
-                45
+                46
               ]
             },
             {
@@ -333,7 +441,7 @@
               ],
               "uv": [
                 48,
-                52
+                53
               ]
             }
           ]
@@ -375,22 +483,6 @@
           ]
         },
         {
-          "name": "locator_hand_secondary",
-          "parent": "arm_right",
-          "pivot": [
-            1,
-            -1,
-            0
-          ],
-          "locators": {
-            "hand_secondary": [
-              -15.2,
-              11.5,
-              0
-            ]
-          }
-        },
-        {
           "name": "arm_right2",
           "parent": "arm_right",
           "pivot": [
@@ -413,11 +505,27 @@
               "inflate": 0.25,
               "uv": [
                 12,
-                53
+                54
               ],
               "mirror": true
             }
           ]
+        },
+        {
+          "name": "locator_hand_secondary",
+          "parent": "arm_right2",
+          "pivot": [
+            1,
+            -1,
+            0
+          ],
+          "locators": {
+            "hand_secondary": [
+              -15.2,
+              11.5,
+              0
+            ]
+          }
         },
         {
           "name": "arm_left",
@@ -448,22 +556,6 @@
           ]
         },
         {
-          "name": "locator_hand_primary",
-          "parent": "arm_left",
-          "pivot": [
-            -1,
-            -1,
-            0
-          ],
-          "locators": {
-            "hand_primary": [
-              15.2,
-              12.5,
-              0
-            ]
-          }
-        },
-        {
           "name": "arm_left2",
           "parent": "arm_left",
           "pivot": [
@@ -486,10 +578,26 @@
               "inflate": 0.25,
               "uv": [
                 28,
-                53
+                54
               ]
             }
           ]
+        },
+        {
+          "name": "locator_hand_primary",
+          "parent": "arm_left2",
+          "pivot": [
+            -1,
+            -1,
+            0
+          ],
+          "locators": {
+            "hand_primary": [
+              15.2,
+              12.5,
+              0
+            ]
+          }
         },
         {
           "name": "locator_item_head",
@@ -585,8 +693,8 @@
           "parent": "legs",
           "pivot": [
             -3.5,
-            5,
-            -2
+            6,
+            2
           ],
           "cubes": [
             {
@@ -597,7 +705,7 @@
               ],
               "size": [
                 6,
-                3,
+                4,
                 7
               ],
               "uv": [
@@ -612,8 +720,8 @@
           "parent": "leg_right",
           "pivot": [
             -3.5,
-            3,
-            -2
+            5,
+            2
           ],
           "cubes": [
             {
@@ -655,8 +763,8 @@
           "parent": "legs",
           "pivot": [
             3.5,
-            5,
-            -2
+            6,
+            2
           ],
           "cubes": [
             {
@@ -667,7 +775,7 @@
               ],
               "size": [
                 6,
-                3,
+                4,
                 7
               ],
               "uv": [
@@ -682,8 +790,8 @@
           "parent": "leg_left",
           "pivot": [
             3.5,
-            3,
-            -2
+            5,
+            2
           ],
           "cubes": [
             {
@@ -717,6 +825,85 @@
               3.5,
               0,
               0
+            ]
+          }
+        },
+        {
+          "name": "tail",
+          "parent": "body",
+          "pivot": [
+            0,
+            6.5,
+            5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3,
+                4.5,
+                4
+              ],
+              "size": [
+                6,
+                4,
+                6
+              ],
+              "uv": [
+                0,
+                61
+              ]
+            }
+          ]
+        },
+        {
+          "name": "locator_tail",
+          "parent": "tail",
+          "pivot": [
+            0,
+            6.5,
+            8
+          ]
+        },
+        {
+          "name": "tail2",
+          "parent": "tail",
+          "pivot": [
+            0,
+            6.5,
+            9
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2,
+                5,
+                9
+              ],
+              "size": [
+                4,
+                3,
+                4
+              ],
+              "uv": [
+                27,
+                64
+              ]
+            }
+          ]
+        },
+        {
+          "name": "locator_tail_tip",
+          "parent": "tail2",
+          "pivot": [
+            0,
+            6.5,
+            13
+          ],
+          "locators": {
+            "tail_tip": [
+              0,
+              7,
+              12
             ]
           }
         },

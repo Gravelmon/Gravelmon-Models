@@ -21,6 +21,9 @@
         "profile",
         "float"
       ],
+      "quirks": [
+        "q.bedrock_quirk('enjin_cuddlur', 'blink')"
+      ],
       "animations": [
         "q.bedrock('enjin_cuddlur', 'ground_idle')"
       ]
@@ -29,6 +32,9 @@
       "poseTypes": [
         "walk",
         "swim"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('enjin_cuddlur', 'blink')"
       ],
       "animations": [
         "q.bedrock('enjin_cuddlur', 'ground_walk')"
