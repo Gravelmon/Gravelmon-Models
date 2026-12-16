@@ -1,0 +1,43 @@
+{
+  "game": "pokemon",
+  "pokemon": "misdreavus",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "misdreavus",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-16T03:41:18.331Z",
+      "models": [
+        "soulstones/epochmisdreavus/soulstones_epochmisdreavus.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochmisdreavus/soulstones_epochmisdreavus.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochmisdreavus/texture__epochmisdreavus.png",
+        "soulstones/epochmisdreavus/epochmisdreavus_alpha.png",
+        "soulstones/epochmisdreavus/epochmisdreavus_anomaly.png",
+        "soulstones/epochmisdreavus/epochmisdreavus_anomaly_emissive.png",
+        "soulstones/epochmisdreavus/epochmisdreavus_emissive.png",
+        "soulstones/epochmisdreavus/epochmisdreavus_shiny.png",
+        "soulstones/epochmisdreavus/epochmisdreavus_shiny_emissive.png",
+        "soulstones/epochmisdreavus/epochmisdreavus.png"
+      ],
+      "sounds": [
+        "soulstones/epochmisdreavus/epochmisdreavus_cry.ogg"
+      ]
+    }
+  ]
+}

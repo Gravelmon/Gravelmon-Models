@@ -1,20 +1,23 @@
 {
   "species": "cobblemon:misdreavus",
-  "order": 173,
+  "order": 164,
   "variations": [
     {
       "aspects": [
         "epoch"
       ],
-      "model": "cobblemon:cutout_gravelmon_41_by_42.geo",
-      "poser": "cobblemon:cutout_gravelmon_41_by_42",
-      "texture": "cobblemon:textures/pokemon/soulstones/epochmisdreavus.png",
+      "poser": "cobblemon:soulstones_epochmisdreavus",
+      "model": "cobblemon:soulstones_epochmisdreavus.geo",
+      "texture": "cobblemon:textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus.png",
       "layers": [
         {
-          "name": "emissive"
+          "name": "transparentEmissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_emissive.png",
+          "emissive": true,
+          "translucent": true
         },
         {
-          "name": "transparentEmissive"
+          "name": "emissive"
         },
         {
           "name": "tail"
@@ -33,6 +36,50 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "epoch"
+      ],
+      "texture": "cobblemon:textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_shiny.png",
+      "layers": [
+        {
+          "name": "transparentEmissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_shiny_emissive.png",
+          "emissive": true,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "epoch"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_alpha.png",
+          "emissive": true,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "anomaly",
+        "epoch"
+      ],
+      "texture": "cobblemon:textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_anomaly.png",
+      "layers": [
+        {
+          "name": "transparentEmissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_anomaly_emissive.png",
+          "emissive": true,
+          "translucent": true
         }
       ]
     }

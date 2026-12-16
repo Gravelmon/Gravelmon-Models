@@ -1,6 +1,17 @@
 {
   "files": {
     "164_misdreavus_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_misdreavus_epoch.json",
-    "epochmisdreavus.png": "assets/cobblemon/textures/pokemon/soulstones/epochmisdreavus.png"
+    "epochmisdreavus.png": "assets/cobblemon/textures/pokemon/soulstones/epochmisdreavus.png",
+    "epochmisdreavus_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_alpha.png",
+    "epochmisdreavus_anomaly.png": "assets/cobblemon/textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_anomaly.png",
+    "epochmisdreavus_anomaly_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_anomaly_emissive.png",
+    "epochmisdreavus_cry.ogg": "assets/gravelmon/sounds/pokemon/soulstones/epochmisdreavus_cry.ogg",
+    "epochmisdreavus_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_emissive.png",
+    "epochmisdreavus_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_shiny.png",
+    "epochmisdreavus_shiny_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus_shiny_emissive.png",
+    "soulstones_epochmisdreavus.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochmisdreavus.animation.json",
+    "soulstones_epochmisdreavus.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochmisdreavus.geo.json",
+    "soulstones_epochmisdreavus.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochmisdreavus.json",
+    "texture__epochmisdreavus.png": "assets/cobblemon/textures/pokemon/soulstones/epochmisdreavus/epochmisdreavus.png"
   }
 }
