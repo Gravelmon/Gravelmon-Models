@@ -1,0 +1,41 @@
+{
+  "game": "pokemon",
+  "pokemon": "foongus",
+  "entries": [
+    {
+      "formAspects": [
+        "nodorran"
+      ],
+      "inheritsFrom": {
+        "pokemon": "foongus",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-17T21:07:35.800Z",
+      "models": [
+        "nodorro/nodorranfoongus/nodorro_nodorranfoongus.geo.json"
+      ],
+      "animations": [
+        "nodorro/nodorranfoongus/nodorro_nodorranfoongus.animation.json"
+      ],
+      "textures": [
+        "nodorro/nodorranfoongus/texture__nodorranfoongus.png",
+        "nodorro/nodorranfoongus/nodorranfoongus_alpha.png",
+        "nodorro/nodorranfoongus/nodorranfoongus_balm.png",
+        "nodorro/nodorranfoongus/nodorranfoongus_balm_shiny.png",
+        "nodorro/nodorranfoongus/nodorranfoongus_shiny.png",
+        "nodorro/nodorranfoongus/nodorranfoongus.png"
+      ],
+      "sounds": [
+        "nodorro/nodorranfoongus/nodorranfoongus_cry.ogg"
+      ]
+    }
+  ]
+}
