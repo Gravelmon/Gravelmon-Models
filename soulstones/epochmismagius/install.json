@@ -1,6 +1,17 @@
 {
   "files": {
     "164_mismagius_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_mismagius_epoch.json",
-    "epochmismagius.png": "assets/cobblemon/textures/pokemon/soulstones/epochmismagius.png"
+    "epochmismagius.png": "assets/cobblemon/textures/pokemon/soulstones/epochmismagius.png",
+    "epochmismagius_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochmismagius/epochmismagius_alpha.png",
+    "epochmismagius_anomaly.png": "assets/cobblemon/textures/pokemon/soulstones/epochmismagius/epochmismagius_anomaly.png",
+    "epochmismagius_anomaly_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochmismagius/epochmismagius_anomaly_emissive.png",
+    "epochmismagius_cry.ogg": "assets/gravelmon/sounds/pokemon/soulstones/epochmismagius_cry.ogg",
+    "epochmismagius_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochmismagius/epochmismagius_emissive.png",
+    "epochmismagius_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochmismagius/epochmismagius_shiny.png",
+    "epochmismagius_shiny_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochmismagius/epochmismagius_shiny_emissive.png",
+    "soulstones_epochmismagius.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochmismagius.animation.json",
+    "soulstones_epochmismagius.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochmismagius.geo.json",
+    "soulstones_epochmismagius.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochmismagius.json",
+    "texture__epochmismagius.png": "assets/cobblemon/textures/pokemon/soulstones/epochmismagius/epochmismagius.png"
   }
 }
