@@ -1,0 +1,39 @@
+{
+  "game": "pokemon",
+  "pokemon": "amoonguss",
+  "entries": [
+    {
+      "formAspects": [
+        "nodorran"
+      ],
+      "inheritsFrom": {
+        "pokemon": "amoonguss",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-17T21:09:50.524Z",
+      "models": [
+        "nodorro/nodorranamoonguss/nodorro_nodorranamoonguss.geo.json"
+      ],
+      "animations": [
+        "nodorro/nodorranamoonguss/nodorro_nodorranamoonguss.animation.json"
+      ],
+      "textures": [
+        "nodorro/nodorranamoonguss/texture__nodorranamoonguss.png",
+        "nodorro/nodorranamoonguss/nodorranamoonguss_alpha.png",
+        "nodorro/nodorranamoonguss/nodorranamoonguss_shiny.png",
+        "nodorro/nodorranamoonguss/nodorranamoonguss.png"
+      ],
+      "sounds": [
+        "nodorro/nodorranamoonguss/nodorranamoonguss_cry.ogg"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,13 @@
 {
   "files": {
     "167_amoonguss_nodorran.json": "assets/cobblemon/bedrock/species/additional_forms/167_amoonguss_nodorran.json",
-    "nodorranamoonguss.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranamoonguss.png"
+    "nodorranamoonguss.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranamoonguss.png",
+    "nodorranamoonguss_alpha.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranamoonguss/nodorranamoonguss_alpha.png",
+    "nodorranamoonguss_cry.ogg": "assets/gravelmon/sounds/pokemon/nodorro/nodorranamoonguss_cry.ogg",
+    "nodorranamoonguss_shiny.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranamoonguss/nodorranamoonguss_shiny.png",
+    "nodorro_nodorranamoonguss.animation.json": "assets/cobblemon/bedrock/pokemon/animations/nodorro_nodorranamoonguss.animation.json",
+    "nodorro_nodorranamoonguss.geo.json": "assets/cobblemon/bedrock/pokemon/models/nodorro_nodorranamoonguss.geo.json",
+    "nodorro_nodorranamoonguss.json": "assets/cobblemon/bedrock/pokemon/posers/nodorro_nodorranamoonguss.json",
+    "texture__nodorranamoonguss.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranamoonguss/nodorranamoonguss.png"
   }
 }
