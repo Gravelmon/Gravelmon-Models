@@ -1,6 +1,12 @@
 {
   "files": {
     "0_cuddlur_base.json": "assets/cobblemon/bedrock/species/enjin/0_cuddlur_base.json",
-    "cuddlur.png": "assets/cobblemon/textures/pokemon/enjin/cuddlur.png"
+    "cuddlur.png": "assets/cobblemon/textures/pokemon/enjin/cuddlur.png",
+    "cuddlur_alpha.png": "assets/cobblemon/textures/pokemon/enjin/cuddlur/cuddlur_alpha.png",
+    "cuddlur_shiny.png": "assets/cobblemon/textures/pokemon/enjin/cuddlur/cuddlur_shiny.png",
+    "enjin_cuddlur.animation.json": "assets/cobblemon/bedrock/pokemon/animations/enjin_cuddlur.animation.json",
+    "enjin_cuddlur.geo.json": "assets/cobblemon/bedrock/pokemon/models/enjin_cuddlur.geo.json",
+    "enjin_cuddlur.json": "assets/cobblemon/bedrock/pokemon/posers/enjin_cuddlur.json",
+    "texture__cuddlur.png": "assets/cobblemon/textures/pokemon/enjin/cuddlur/cuddlur.png"
   }
 }

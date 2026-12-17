@@ -4,9 +4,9 @@
   "variations": [
     {
       "aspects": [],
-      "model": "cobblemon:cutout_gravelmon_47_by_61.geo",
-      "poser": "cobblemon:cutout_gravelmon_47_by_61",
-      "texture": "cobblemon:textures/pokemon/enjin/cuddlur.png",
+      "poser": "cobblemon:enjin_cuddlur",
+      "model": "cobblemon:enjin_cuddlur.geo",
+      "texture": "cobblemon:textures/pokemon/enjin/cuddlur/cuddlur.png",
       "layers": [
         {
           "name": "emissive"
@@ -31,6 +31,24 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/enjin/cuddlur/cuddlur_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/enjin/cuddlur/cuddlur_alpha.png",
+          "emissive": true
         }
       ]
     }

@@ -1,0 +1,31 @@
+{
+  "game": "enjin",
+  "pokemon": "cuddlur",
+  "entries": [
+    {
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "pullRequestNumber": 100098,
+      "submittedAt": "2026-12-15T19:15:50.841Z",
+      "models": [
+        "enjin/cuddlur/enjin_cuddlur.geo.json"
+      ],
+      "animations": [
+        "enjin/cuddlur/enjin_cuddlur.animation.json"
+      ],
+      "textures": [
+        "enjin/cuddlur/texture__cuddlur.png",
+        "enjin/cuddlur/cuddlur_alpha.png",
+        "enjin/cuddlur/cuddlur_shiny.png",
+        "enjin/cuddlur/cuddlur.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
