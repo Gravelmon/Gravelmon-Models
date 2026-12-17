@@ -1,6 +1,15 @@
 {
   "files": {
     "167_foongus_nodorran.json": "assets/cobblemon/bedrock/species/additional_forms/167_foongus_nodorran.json",
-    "nodorranfoongus.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranfoongus.png"
+    "nodorranfoongus.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranfoongus.png",
+    "nodorranfoongus_alpha.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus_alpha.png",
+    "nodorranfoongus_balm.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus_balm.png",
+    "nodorranfoongus_balm_shiny.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus_balm_shiny.png",
+    "nodorranfoongus_cry.ogg": "assets/gravelmon/sounds/pokemon/nodorro/nodorranfoongus_cry.ogg",
+    "nodorranfoongus_shiny.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus_shiny.png",
+    "nodorro_nodorranfoongus.animation.json": "assets/cobblemon/bedrock/pokemon/animations/nodorro_nodorranfoongus.animation.json",
+    "nodorro_nodorranfoongus.geo.json": "assets/cobblemon/bedrock/pokemon/models/nodorro_nodorranfoongus.geo.json",
+    "nodorro_nodorranfoongus.json": "assets/cobblemon/bedrock/pokemon/posers/nodorro_nodorranfoongus.json",
+    "texture__nodorranfoongus.png": "assets/cobblemon/textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus.png"
   }
 }

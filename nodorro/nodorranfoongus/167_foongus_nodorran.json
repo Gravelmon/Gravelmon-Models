@@ -1,14 +1,14 @@
 {
   "species": "cobblemon:foongus",
-  "order": 176,
+  "order": 167,
   "variations": [
     {
       "aspects": [
         "nodorran"
       ],
-      "model": "cobblemon:cutout_gravelmon_28_by_31.geo",
-      "poser": "cobblemon:cutout_gravelmon_28_by_31",
-      "texture": "cobblemon:textures/pokemon/nodorro/nodorranfoongus.png",
+      "poser": "cobblemon:nodorro_nodorranfoongus",
+      "model": "cobblemon:nodorro_nodorranfoongus.geo",
+      "texture": "cobblemon:textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus.png",
       "layers": [
         {
           "name": "emissive"
@@ -35,6 +35,39 @@
           "texture": "cobblemon:textures/empty_texture.png"
         }
       ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "nodorran"
+      ],
+      "texture": "cobblemon:textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "nodorran"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus_alpha.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "balm"
+      ],
+      "texture": "cobblemon:textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus_balm.png"
+    },
+    {
+      "aspects": [
+        "balm",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/nodorro/nodorranfoongus/nodorranfoongus_balm_shiny.png"
     }
   ]
 }
