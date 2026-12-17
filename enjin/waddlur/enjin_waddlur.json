@@ -1,0 +1,38 @@
+{
+  "portraitScale": 2,
+  "portraitTranslation": [
+    0,
+    -1.125,
+    0
+  ],
+  "profileScale": 1,
+  "profileTranslation": [
+    0,
+    0.3,
+    0
+  ],
+  "rootBone": "waddlur",
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "stand",
+        "none",
+        "portrait",
+        "profile",
+        "float"
+      ],
+      "animations": [
+        "q.bedrock('enjin_waddlur', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "walk",
+        "swim"
+      ],
+      "animations": [
+        "q.bedrock('enjin_waddlur', 'ground_walk')"
+      ]
+    }
+  }
+}

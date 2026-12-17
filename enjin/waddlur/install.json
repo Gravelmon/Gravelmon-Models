@@ -1,6 +1,12 @@
 {
   "files": {
     "0_waddlur_base.json": "assets/cobblemon/bedrock/species/enjin/0_waddlur_base.json",
-    "waddlur.png": "assets/cobblemon/textures/pokemon/enjin/waddlur.png"
+    "enjin_waddlur.animation.json": "assets/cobblemon/bedrock/pokemon/animations/enjin_waddlur.animation.json",
+    "enjin_waddlur.geo.json": "assets/cobblemon/bedrock/pokemon/models/enjin_waddlur.geo.json",
+    "enjin_waddlur.json": "assets/cobblemon/bedrock/pokemon/posers/enjin_waddlur.json",
+    "texture__waddlur.png": "assets/cobblemon/textures/pokemon/enjin/waddlur/waddlur.png",
+    "waddlur.png": "assets/cobblemon/textures/pokemon/enjin/waddlur.png",
+    "waddlur_alpha.png": "assets/cobblemon/textures/pokemon/enjin/waddlur/waddlur_alpha.png",
+    "waddlur_shiny.png": "assets/cobblemon/textures/pokemon/enjin/waddlur/waddlur_shiny.png"
   }
 }
