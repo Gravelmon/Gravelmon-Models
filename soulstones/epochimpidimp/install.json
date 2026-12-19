@@ -1,6 +1,14 @@
 {
   "files": {
     "164_impidimp_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_impidimp_epoch.json",
-    "epochimpidimp.png": "assets/cobblemon/textures/pokemon/soulstones/epochimpidimp.png"
+    "epochimpidimp.png": "assets/cobblemon/textures/pokemon/soulstones/epochimpidimp.png",
+    "impidimp_epoch.png": "assets/cobblemon/textures/pokemon/soulstones/epochimpidimp/impidimp_epoch.png",
+    "impidimp_epoch_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochimpidimp/impidimp_epoch_alpha.png",
+    "impidimp_epoch_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochimpidimp/impidimp_epoch_emissive.png",
+    "impidimp_epoch_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochimpidimp/impidimp_epoch_shiny.png",
+    "impidimp_epoch_shiny_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochimpidimp/impidimp_epoch_shiny_emissive.png",
+    "soulstones_epochimpidimp.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochimpidimp.animation.json",
+    "soulstones_epochimpidimp.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochimpidimp.geo.json",
+    "soulstones_epochimpidimp.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochimpidimp.json"
   }
 }
