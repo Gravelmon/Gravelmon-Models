@@ -1,0 +1,37 @@
+{
+  "game": "pokemon",
+  "pokemon": "impidimp",
+  "entries": [
+    {
+      "formAspects": [
+        "varitasian"
+      ],
+      "inheritsFrom": {
+        "pokemon": "impidimp",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-19T13:44:48.209Z",
+      "models": [
+        "varitas/varitasianimpidimp/varitas_varitasianimpidimp.geo.json"
+      ],
+      "animations": [
+        "varitas/varitasianimpidimp/varitas_varitasianimpidimp.animation.json"
+      ],
+      "textures": [
+        "varitas/varitasianimpidimp/impidimp_varitasian.png",
+        "varitas/varitasianimpidimp/impidimp_varitasian_alpha.png",
+        "varitas/varitasianimpidimp/impidimp_varitasian_shiny.png",
+        "varitas/varitasianimpidimp/varitasianimpidimp.png"
+      ],
+      "sounds": []
+    }
+  ]
+}

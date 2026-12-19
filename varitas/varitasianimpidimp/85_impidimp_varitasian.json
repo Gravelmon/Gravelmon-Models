@@ -1,14 +1,14 @@
 {
   "species": "cobblemon:impidimp",
-  "order": 94,
+  "order": 85,
   "variations": [
     {
       "aspects": [
         "varitasian"
       ],
-      "model": "cobblemon:cutout_gravelmon_44_by_54.geo",
-      "poser": "cobblemon:cutout_gravelmon_44_by_54",
-      "texture": "cobblemon:textures/pokemon/varitas/varitasianimpidimp.png",
+      "poser": "cobblemon:varitas_varitasianimpidimp",
+      "model": "cobblemon:varitas_varitasianimpidimp.geo",
+      "texture": "cobblemon:textures/pokemon/varitas/varitasianimpidimp/impidimp_varitasian.png",
       "layers": [
         {
           "name": "emissive"
@@ -33,6 +33,26 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "varitasian"
+      ],
+      "texture": "cobblemon:textures/pokemon/varitas/varitasianimpidimp/impidimp_varitasian_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "varitasian"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/varitas/varitasianimpidimp/impidimp_varitasian_alpha.png",
+          "emissive": true
         }
       ]
     }

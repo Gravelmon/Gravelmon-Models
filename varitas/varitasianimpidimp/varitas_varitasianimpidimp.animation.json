@@ -1,0 +1,637 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.varitas_varitasianimpidimp.ground_idle": {
+      "loop": true,
+      "animation_length": 1.3333,
+      "bones": {
+        "body": {
+          "position": [
+            0,
+            "-2.1+math.cos(q.anim_time*90*3)*-0.72",
+            "0+math.cos(q.anim_time*90*3)*0.6"
+          ]
+        },
+        "torso": {
+          "rotation": [
+            "10-math.cos(q.anim_time*90*3-45)*-5",
+            0,
+            0
+          ]
+        },
+        "arm_left": {
+          "rotation": [
+            5.24451,
+            20.245,
+            "12.985285324+math.cos(q.anim_time*90*3-90)*5"
+          ]
+        },
+        "arm_left2": {
+          "rotation": [
+            0,
+            "40-math.cos(q.anim_time*90*3-135)*5",
+            0
+          ]
+        },
+        "arm_left3": {
+          "rotation": [
+            0,
+            20,
+            0
+          ]
+        },
+        "hand_left": {
+          "rotation": [
+            -26.8426,
+            -17.4713,
+            "-55.0429+math.cos(q.anim_time*90*3-225)*5"
+          ]
+        },
+        "finger_back_left": {
+          "rotation": [
+            0,
+            -10,
+            "2.5+math.cos(q.anim_time*90*3-270)*10"
+          ]
+        },
+        "finger_front_left": {
+          "rotation": [
+            0,
+            10,
+            "7.5+math.cos(q.anim_time*90*3-270)*10"
+          ]
+        },
+        "thumb_left": {
+          "rotation": [
+            0,
+            "-40-math.cos(q.anim_time*90*3-270)*10",
+            0
+          ]
+        },
+        "thumb_left2": {
+          "rotation": [
+            0,
+            "-7.5-math.cos(q.anim_time*90*3-315)*5",
+            0
+          ]
+        },
+        "arm_right": {
+          "rotation": [
+            5.24451,
+            -20.245,
+            "-12.985285324-math.cos(q.anim_time*90*3-90)*5"
+          ]
+        },
+        "arm_right2": {
+          "rotation": [
+            0,
+            "-40+math.cos(q.anim_time*90*3-135)*5",
+            0
+          ]
+        },
+        "arm_right3": {
+          "rotation": [
+            0,
+            -20,
+            0
+          ]
+        },
+        "hand_right": {
+          "rotation": [
+            -26.8426,
+            17.4713,
+            "55.0429-math.cos(q.anim_time*90*3-225)*5"
+          ]
+        },
+        "finger_back_right": {
+          "rotation": [
+            0,
+            10,
+            "-2.5-math.cos(q.anim_time*90*3-270)*10"
+          ]
+        },
+        "finger_front_right": {
+          "rotation": [
+            0,
+            -10,
+            "-7.5-math.cos(q.anim_time*90*3-270)*10"
+          ]
+        },
+        "thumb_right": {
+          "rotation": [
+            0,
+            "40+math.cos(q.anim_time*90*3-270)*10",
+            0
+          ]
+        },
+        "thumb_right2": {
+          "rotation": [
+            0,
+            "7.5+math.cos(q.anim_time*90*3-315)*5",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-5-math.cos(q.anim_time*90*3-90)*7.5",
+            0,
+            0
+          ]
+        },
+        "leg_left": {
+          "rotation": [
+            "-37.415361384-math.cos(q.anim_time*90*3)*10",
+            -16.72344,
+            -26.19457
+          ],
+          "position": [
+            "-0-math.cos(q.anim_time*90*3)*-0.15",
+            0,
+            0
+          ]
+        },
+        "leg_left2": {
+          "rotation": [
+            "27.5-math.cos(q.anim_time*90*3)*10",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leg_left3": {
+          "rotation": [
+            "29.976380949-math.cos(q.anim_time*90*3)*-30",
+            -1.2497,
+            2.16541
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot_left": {
+          "rotation": [
+            "-9.9682-math.cos(q.anim_time*90*3)*10",
+            "7.407-math.cos(q.anim_time*90*3)*-4",
+            "22.2896+math.cos(q.anim_time*90*3)*-1"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leg_right": {
+          "rotation": [
+            "-37.415361384-math.cos(q.anim_time*90*3)*10",
+            16.72344,
+            26.19457
+          ],
+          "position": [
+            "0+math.cos(q.anim_time*90*3)*-0.15",
+            0,
+            0
+          ]
+        },
+        "leg_right2": {
+          "rotation": [
+            "27.5-math.cos(q.anim_time*90*3)*10",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leg_right3": {
+          "rotation": [
+            "29.976380949-math.cos(q.anim_time*90*3)*-30",
+            1.2497,
+            -2.16541
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot_right": {
+          "rotation": [
+            "-9.9682-math.cos(q.anim_time*90*3)*10",
+            "-7.407+math.cos(q.anim_time*90*3)*-4",
+            "-22.2896-math.cos(q.anim_time*90*3)*-1"
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "tongue": {
+          "rotation": [
+            "-50-math.cos(q.anim_time*90*3-180)*15",
+            0,
+            0
+          ]
+        },
+        "tongue2": {
+          "rotation": [
+            "25-math.cos(q.anim_time*90*3-270)*15",
+            0,
+            0
+          ]
+        },
+        "mouth_closed": {
+          "scale": 0.99
+        },
+        "mouth_open": {
+          "scale": 0.99
+        },
+        "wing_head": {
+          "position": [
+            0,
+            0,
+            0.3
+          ],
+          "scale": 0.9
+        },
+        "ear_left": {
+          "rotation": [
+            0.6574,
+            -7.4713,
+            -5.0429
+          ]
+        },
+        "ear_right": {
+          "rotation": [
+            0.6574,
+            7.4713,
+            5.0429
+          ]
+        }
+      }
+    },
+    "animation.varitas_varitasianimpidimp.sleep": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": [
+            -10,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            -7.4,
+            0
+          ]
+        },
+        "torso": {
+          "rotation": [
+            "-0-math.cos(q.anim_time*90*2-45)*2.5",
+            0,
+            "0+math.cos(q.anim_time*90*1-45)*-2.5"
+          ]
+        },
+        "arm_left": {
+          "rotation": [
+            -125.8411,
+            31.659,
+            33.065
+          ]
+        },
+        "arm_left2": {
+          "rotation": [
+            0,
+            0,
+            62.5
+          ]
+        },
+        "arm_left3": {
+          "rotation": [
+            0,
+            0,
+            35
+          ]
+        },
+        "hand_left": {
+          "rotation": [
+            -25,
+            0,
+            15
+          ]
+        },
+        "finger_back_left": {
+          "rotation": [
+            -8.9526,
+            -17.8688,
+            22.2063
+          ]
+        },
+        "finger_back_left2": {
+          "rotation": [
+            0,
+            0,
+            32.5
+          ]
+        },
+        "finger_front_left": {
+          "rotation": [
+            -2.4337,
+            19.4283,
+            6.3476
+          ]
+        },
+        "finger_front_left2": {
+          "rotation": [
+            0,
+            0,
+            30
+          ]
+        },
+        "thumb_left": {
+          "rotation": [
+            11.7422,
+            -52.8189,
+            3.8913
+          ]
+        },
+        "thumb_left2": {
+          "rotation": [
+            0,
+            -35,
+            0
+          ]
+        },
+        "arm_right": {
+          "rotation": [
+            -125.8411,
+            -31.659,
+            -33.065
+          ]
+        },
+        "arm_right2": {
+          "rotation": [
+            0,
+            0,
+            -62.5
+          ]
+        },
+        "arm_right3": {
+          "rotation": [
+            0,
+            0,
+            -35
+          ]
+        },
+        "hand_right": {
+          "rotation": [
+            -25,
+            0,
+            -15
+          ]
+        },
+        "finger_back_right": {
+          "rotation": [
+            -8.9526,
+            17.8688,
+            -22.2063
+          ]
+        },
+        "finger_back_right2": {
+          "rotation": [
+            0,
+            0,
+            -32.5
+          ]
+        },
+        "finger_front_right": {
+          "rotation": [
+            -2.4337,
+            -19.4283,
+            -6.3476
+          ]
+        },
+        "finger_front_right2": {
+          "rotation": [
+            0,
+            0,
+            -30
+          ]
+        },
+        "thumb_right": {
+          "rotation": [
+            11.7422,
+            52.8189,
+            -3.8913
+          ]
+        },
+        "thumb_right2": {
+          "rotation": [
+            0,
+            35,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            25,
+            0,
+            0
+          ]
+        },
+        "pupil_left": {
+          "position": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        "eyelid_left": {
+          "position": [
+            0,
+            0,
+            -0.1
+          ]
+        },
+        "pupil_right": {
+          "position": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        "eyelid_right": {
+          "position": [
+            0,
+            0,
+            -0.1
+          ]
+        },
+        "mouth_open": {
+          "scale": 0.99
+        },
+        "tongue": {
+          "scale": 0
+        },
+        "wing_head": {
+          "position": [
+            0,
+            0,
+            0.3
+          ],
+          "scale": 0.9
+        },
+        "legs": {
+          "rotation": [
+            -22.5,
+            0,
+            0
+          ]
+        },
+        "leg_left": {
+          "rotation": [
+            -134.3086,
+            -26.4885,
+            7.6734
+          ],
+          "position": [
+            0,
+            -0.3,
+            -0.3
+          ]
+        },
+        "leg_left2": {
+          "rotation": [
+            72.5,
+            0,
+            0
+          ]
+        },
+        "leg_left3": {
+          "rotation": [
+            72.5,
+            0,
+            0
+          ]
+        },
+        "foot_left": {
+          "rotation": [
+            15.5438,
+            4.2413,
+            -19.2612
+          ]
+        },
+        "leg_right": {
+          "rotation": [
+            -134.3086,
+            26.4885,
+            -7.6734
+          ],
+          "position": [
+            0,
+            -0.3,
+            -0.3
+          ]
+        },
+        "leg_right2": {
+          "rotation": [
+            72.5,
+            0,
+            0
+          ]
+        },
+        "leg_right3": {
+          "rotation": [
+            72.5,
+            0,
+            0
+          ]
+        },
+        "foot_right": {
+          "rotation": [
+            15.5438,
+            -4.2413,
+            19.2612
+          ]
+        }
+      }
+    },
+    "animation.varitas_varitasianimpidimp.blink": {
+      "animation_length": 0.1667,
+      "bones": {
+        "pupil_left": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0.1
+            ],
+            "0.125": [
+              0,
+              0,
+              0.1
+            ],
+            "0.1667": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "eyelid_left": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              -0.1
+            ],
+            "0.125": [
+              0,
+              0,
+              -0.1
+            ],
+            "0.1667": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "pupil_right": {
+          "position": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        "eyelid_right": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              -0.1
+            ],
+            "0.125": [
+              0,
+              0,
+              -0.1
+            ],
+            "0.1667": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,12 @@
 {
   "files": {
     "85_impidimp_varitasian.json": "assets/cobblemon/bedrock/species/additional_forms/85_impidimp_varitasian.json",
+    "impidimp_varitasian.png": "assets/cobblemon/textures/pokemon/varitas/varitasianimpidimp/impidimp_varitasian.png",
+    "impidimp_varitasian_alpha.png": "assets/cobblemon/textures/pokemon/varitas/varitasianimpidimp/impidimp_varitasian_alpha.png",
+    "impidimp_varitasian_shiny.png": "assets/cobblemon/textures/pokemon/varitas/varitasianimpidimp/impidimp_varitasian_shiny.png",
+    "varitas_varitasianimpidimp.animation.json": "assets/cobblemon/bedrock/pokemon/animations/varitas_varitasianimpidimp.animation.json",
+    "varitas_varitasianimpidimp.geo.json": "assets/cobblemon/bedrock/pokemon/models/varitas_varitasianimpidimp.geo.json",
+    "varitas_varitasianimpidimp.json": "assets/cobblemon/bedrock/pokemon/posers/varitas_varitasianimpidimp.json",
     "varitasianimpidimp.png": "assets/cobblemon/textures/pokemon/varitas/varitasianimpidimp.png"
   }
 }
