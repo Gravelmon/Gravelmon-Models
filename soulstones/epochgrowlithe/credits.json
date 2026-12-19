@@ -1,0 +1,37 @@
+{
+  "game": "pokemon",
+  "pokemon": "growlithe",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "growlithe",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "RobinDeFloof"
+      },
+      "contributors": [
+        {
+          "login": "RobinDeFloof"
+        }
+      ],
+      "submittedAt": "2026-12-19T09:04:44.328Z",
+      "models": [
+        "soulstones/epochgrowlithe/soulstones_epochgrowlithe.geo.json"
+      ],
+      "animations": [],
+      "textures": [
+        "soulstones/epochgrowlithe/textures__pokemon__growlithe_epoch__growlithe_epoch.png",
+        "soulstones/epochgrowlithe/growlithe_epoch_alpha.png",
+        "soulstones/epochgrowlithe/growlithe_epoch_emissive.png",
+        "soulstones/epochgrowlithe/growlithe_epoch_shiny.png",
+        "soulstones/epochgrowlithe/growlithe_epoch_shiny_emissive.png",
+        "soulstones/epochgrowlithe/epochgrowlithe.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
