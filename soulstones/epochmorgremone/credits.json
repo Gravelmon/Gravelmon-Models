@@ -1,0 +1,39 @@
+{
+  "game": "pokemon",
+  "pokemon": "morgrem",
+  "entries": [
+    {
+      "formAspects": [
+        "epochtwo"
+      ],
+      "inheritsFrom": {
+        "pokemon": "morgrem",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-19T14:07:53.817Z",
+      "models": [
+        "soulstones/epochmorgremone/soulstones_epochmorgremone.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochmorgremone/soulstones_epochmorgremone.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochmorgremone/morgrem_epochone.png",
+        "soulstones/epochmorgremone/morgrem_epochone_alpha.png",
+        "soulstones/epochmorgremone/morgrem_epochone_emissive.png",
+        "soulstones/epochmorgremone/morgrem_epochone_shiny.png",
+        "soulstones/epochmorgremone/morgrem_epochone_shiny_emissive.png",
+        "soulstones/epochmorgremone/epochmorgremone.png"
+      ],
+      "sounds": []
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "portraitScale": 1.44,
+  "portraitTranslation": [
+    0,
+    1,
+    0
+  ],
+  "profileScale": 0.49,
+  "profileTranslation": [
+    0.04,
+    1.01,
+    0
+  ],
+  "headBone": "head",
+  "rootBone": "morgrem",
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "stand",
+        "float",
+        "hover",
+        "profile",
+        "portrait",
+        "none"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochmorgremone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochmorgremone', 'ground_idle')"
+      ]
+    },
+    "walk": {
+      "poseTypes": [
+        "walk",
+        "swim",
+        "fly"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochmorgremone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochmorgremone', 'ground_walk')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('soulstones_epochmorgremone', 'sleep')"
+      ]
+    }
+  }
+}
