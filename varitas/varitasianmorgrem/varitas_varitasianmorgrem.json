@@ -1,0 +1,77 @@
+{
+  "portraitScale": 1.44,
+  "portraitTranslation": [
+    0,
+    1,
+    0
+  ],
+  "profileScale": 0.59,
+  "profileTranslation": [
+    -0.06,
+    0.91,
+    0
+  ],
+  "headBone": "head",
+  "rootBone": "morgrem",
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "stand",
+        "profile",
+        "portrait",
+        "none"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('varitas_varitasianmorgrem', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('varitas_varitasianmorgrem', 'ground_idle')"
+      ]
+    },
+    "walk": {
+      "poseTypes": [
+        "walk"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('varitas_varitasianmorgrem', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('varitas_varitasianmorgrem', 'ground_walk')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('varitas_varitasianmorgrem', 'sleep')"
+      ]
+    },
+    "air_idle": {
+      "poseTypes": [
+        "hover",
+        "float"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('varitas_varitasianmorgrem', 'blink')"
+      ],
+      "animations": [
+        "q.bedrock('varitas_varitasianmorgrem', 'air_idle')"
+      ]
+    },
+    "air_fly": {
+      "poseTypes": [
+        "fly",
+        "swim"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('varitas_varitasianmorgrem', 'blink')"
+      ],
+      "animations": [
+        "q.bedrock('varitas_varitasianmorgrem', 'air_fly')"
+      ]
+    }
+  }
+}
