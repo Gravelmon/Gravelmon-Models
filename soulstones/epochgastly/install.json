@@ -1,6 +1,13 @@
 {
   "files": {
     "164_gastly_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_gastly_epoch.json",
-    "epochgastly.png": "assets/cobblemon/textures/pokemon/soulstones/epochgastly.png"
+    "epochgastly.png": "assets/cobblemon/textures/pokemon/soulstones/epochgastly.png",
+    "epochgastly_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochgastly/epochgastly_alpha.png",
+    "epochgastly_cry.ogg": "assets/gravelmon/sounds/pokemon/soulstones/epochgastly_cry.ogg",
+    "epochgastly_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochgastly/epochgastly_shiny.png",
+    "soulstones_epochgastly.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochgastly.animation.json",
+    "soulstones_epochgastly.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochgastly.geo.json",
+    "soulstones_epochgastly.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochgastly.json",
+    "texture__epochgastly.png": "assets/cobblemon/textures/pokemon/soulstones/epochgastly/epochgastly.png"
   }
 }
