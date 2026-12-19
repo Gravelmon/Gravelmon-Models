@@ -1,0 +1,39 @@
+{
+  "game": "pokemon",
+  "pokemon": "haunter",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "haunter",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-19T21:45:10.006Z",
+      "models": [
+        "soulstones/epochhaunter/soulstones_epochhaunter.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochhaunter/soulstones_epochhaunter.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochhaunter/texture__epochhaunter.png",
+        "soulstones/epochhaunter/epochhaunter_alpha.png",
+        "soulstones/epochhaunter/epochhaunter_shiny.png",
+        "soulstones/epochhaunter/epochhaunter.png"
+      ],
+      "sounds": [
+        "soulstones/epochhaunter/epochhaunter_cry.ogg"
+      ]
+    }
+  ]
+}
