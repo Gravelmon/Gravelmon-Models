@@ -1,0 +1,39 @@
+{
+  "game": "pokemon",
+  "pokemon": "impidimp",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "impidimp",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-19T13:12:44.602Z",
+      "models": [
+        "soulstones/epochimpidimp/soulstones_epochimpidimp.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochimpidimp/soulstones_epochimpidimp.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochimpidimp/impidimp_epoch.png",
+        "soulstones/epochimpidimp/impidimp_epoch_alpha.png",
+        "soulstones/epochimpidimp/impidimp_epoch_emissive.png",
+        "soulstones/epochimpidimp/impidimp_epoch_shiny.png",
+        "soulstones/epochimpidimp/impidimp_epoch_shiny_emissive.png",
+        "soulstones/epochimpidimp/epochimpidimp.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
