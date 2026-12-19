@@ -1,6 +1,14 @@
 {
   "files": {
     "164_growlithe_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_growlithe_epoch.json",
-    "epochgrowlithe.png": "assets/cobblemon/textures/pokemon/soulstones/epochgrowlithe.png"
+    "epochgrowlithe.png": "assets/cobblemon/textures/pokemon/soulstones/epochgrowlithe.png",
+    "growlithe_epoch_alpha.png": "assets/cobblemon/textures/pokemon/growlithe_epoch/growlithe_epoch_alpha.png",
+    "growlithe_epoch_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochgrowlithe/growlithe_epoch_emissive.png",
+    "growlithe_epoch_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochgrowlithe/growlithe_epoch_shiny.png",
+    "growlithe_epoch_shiny_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochgrowlithe/growlithe_epoch_shiny_emissive.png",
+    "soulstones_epochgrowlithe.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochgrowlithe.animation.json",
+    "soulstones_epochgrowlithe.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochgrowlithe.geo.json",
+    "soulstones_epochgrowlithe.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochgrowlithe.json",
+    "textures__pokemon__growlithe_epoch__growlithe_epoch.png": "assets/cobblemon/textures/pokemon/soulstones/epochgrowlithe/textures/pokemon/growlithe_epoch/growlithe_epoch.png"
   }
 }

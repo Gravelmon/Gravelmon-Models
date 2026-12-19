@@ -1,17 +1,19 @@
 {
   "species": "cobblemon:growlithe",
-  "order": 173,
+  "order": 164,
   "variations": [
     {
       "aspects": [
         "epoch"
       ],
-      "model": "cobblemon:cutout_gravelmon_46_by_54.geo",
-      "poser": "cobblemon:cutout_gravelmon_46_by_54",
-      "texture": "cobblemon:textures/pokemon/soulstones/epochgrowlithe.png",
+      "poser": "cobblemon:soulstones_epochgrowlithe",
+      "model": "cobblemon:soulstones_epochgrowlithe.geo",
+      "texture": "cobblemon:textures/pokemon/soulstones/epochgrowlithe/textures/pokemon/growlithe_epoch/growlithe_epoch.png",
       "layers": [
         {
-          "name": "emissive"
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochgrowlithe/growlithe_epoch_emissive.png",
+          "emissive": true
         },
         {
           "name": "transparentEmissive"
@@ -33,6 +35,20 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "epoch",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/soulstones/epochgrowlithe/growlithe_epoch_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochgrowlithe/growlithe_epoch_shiny_emissive.png",
+          "emissive": true
         }
       ]
     }
