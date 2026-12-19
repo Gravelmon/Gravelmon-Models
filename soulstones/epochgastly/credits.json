@@ -1,0 +1,39 @@
+{
+  "game": "pokemon",
+  "pokemon": "gastly",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "gastly",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-19T21:36:13.862Z",
+      "models": [
+        "soulstones/epochgastly/soulstones_epochgastly.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochgastly/soulstones_epochgastly.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochgastly/texture__epochgastly.png",
+        "soulstones/epochgastly/epochgastly_alpha.png",
+        "soulstones/epochgastly/epochgastly_shiny.png",
+        "soulstones/epochgastly/epochgastly.png"
+      ],
+      "sounds": [
+        "soulstones/epochgastly/epochgastly_cry.ogg"
+      ]
+    }
+  ]
+}
