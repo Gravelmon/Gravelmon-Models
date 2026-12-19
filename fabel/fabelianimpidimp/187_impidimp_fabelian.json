@@ -1,14 +1,14 @@
 {
   "species": "cobblemon:impidimp",
-  "order": 196,
+  "order": 187,
   "variations": [
     {
       "aspects": [
         "fabelian"
       ],
-      "model": "cobblemon:cutout_gravelmon_128_by_128.geo",
-      "poser": "cobblemon:cutout_gravelmon_128_by_128",
-      "texture": "cobblemon:textures/pokemon/fabel/fabelianimpidimp.png",
+      "poser": "cobblemon:fabel_fabelianimpidimp",
+      "model": "cobblemon:fabel_fabelianimpidimp.geo",
+      "texture": "cobblemon:textures/pokemon/fabel/fabelianimpidimp/impidimp_fabelian.png",
       "layers": [
         {
           "name": "emissive"
@@ -33,6 +33,26 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "fabelian"
+      ],
+      "texture": "cobblemon:textures/pokemon/fabel/fabelianimpidimp/impidimp_fabelian_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "fabelian"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/fabel/fabelianimpidimp/impidimp_fabelian_alpha.png",
+          "emissive": true
         }
       ]
     }

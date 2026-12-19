@@ -1,0 +1,37 @@
+{
+  "game": "pokemon",
+  "pokemon": "impidimp",
+  "entries": [
+    {
+      "formAspects": [
+        "fabelian"
+      ],
+      "inheritsFrom": {
+        "pokemon": "impidimp",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-19T13:00:39.940Z",
+      "models": [
+        "fabel/fabelianimpidimp/fabel_fabelianimpidimp.geo.json"
+      ],
+      "animations": [
+        "fabel/fabelianimpidimp/fabel_fabelianimpidimp.animation.json"
+      ],
+      "textures": [
+        "fabel/fabelianimpidimp/impidimp_fabelian.png",
+        "fabel/fabelianimpidimp/impidimp_fabelian_alpha.png",
+        "fabel/fabelianimpidimp/impidimp_fabelian_shiny.png",
+        "fabel/fabelianimpidimp/fabelianimpidimp.png"
+      ],
+      "sounds": []
+    }
+  ]
+}

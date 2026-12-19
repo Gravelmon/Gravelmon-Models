@@ -1,6 +1,12 @@
 {
   "files": {
     "187_impidimp_fabelian.json": "assets/cobblemon/bedrock/species/additional_forms/187_impidimp_fabelian.json",
-    "fabelianimpidimp.png": "assets/cobblemon/textures/pokemon/fabel/fabelianimpidimp.png"
+    "fabel_fabelianimpidimp.animation.json": "assets/cobblemon/bedrock/pokemon/animations/fabel_fabelianimpidimp.animation.json",
+    "fabel_fabelianimpidimp.geo.json": "assets/cobblemon/bedrock/pokemon/models/fabel_fabelianimpidimp.geo.json",
+    "fabel_fabelianimpidimp.json": "assets/cobblemon/bedrock/pokemon/posers/fabel_fabelianimpidimp.json",
+    "fabelianimpidimp.png": "assets/cobblemon/textures/pokemon/fabel/fabelianimpidimp.png",
+    "impidimp_fabelian.png": "assets/cobblemon/textures/pokemon/fabel/fabelianimpidimp/impidimp_fabelian.png",
+    "impidimp_fabelian_alpha.png": "assets/cobblemon/textures/pokemon/fabel/fabelianimpidimp/impidimp_fabelian_alpha.png",
+    "impidimp_fabelian_shiny.png": "assets/cobblemon/textures/pokemon/fabel/fabelianimpidimp/impidimp_fabelian_shiny.png"
   }
 }
