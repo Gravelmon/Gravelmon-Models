@@ -1,6 +1,12 @@
 {
   "files": {
     "85_morgrem_varitasian.json": "assets/cobblemon/bedrock/species/additional_forms/85_morgrem_varitasian.json",
+    "morgrem_varitasian.png": "assets/cobblemon/textures/pokemon/varitas/varitasianmorgrem/morgrem_varitasian.png",
+    "morgrem_varitasian_alpha.png": "assets/cobblemon/textures/pokemon/varitas/varitasianmorgrem/morgrem_varitasian_alpha.png",
+    "morgrem_varitasian_shiny.png": "assets/cobblemon/textures/pokemon/varitas/varitasianmorgrem/morgrem_varitasian_shiny.png",
+    "varitas_varitasianmorgrem.animation.json": "assets/cobblemon/bedrock/pokemon/animations/varitas_varitasianmorgrem.animation.json",
+    "varitas_varitasianmorgrem.geo.json": "assets/cobblemon/bedrock/pokemon/models/varitas_varitasianmorgrem.geo.json",
+    "varitas_varitasianmorgrem.json": "assets/cobblemon/bedrock/pokemon/posers/varitas_varitasianmorgrem.json",
     "varitasianmorgrem.png": "assets/cobblemon/textures/pokemon/varitas/varitasianmorgrem.png"
   }
 }

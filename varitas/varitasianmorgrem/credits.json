@@ -1,0 +1,37 @@
+{
+  "game": "pokemon",
+  "pokemon": "morgrem",
+  "entries": [
+    {
+      "formAspects": [
+        "varitasian"
+      ],
+      "inheritsFrom": {
+        "pokemon": "morgrem",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-19T14:23:36.490Z",
+      "models": [
+        "varitas/varitasianmorgrem/varitas_varitasianmorgrem.geo.json"
+      ],
+      "animations": [
+        "varitas/varitasianmorgrem/varitas_varitasianmorgrem.animation.json"
+      ],
+      "textures": [
+        "varitas/varitasianmorgrem/morgrem_varitasian.png",
+        "varitas/varitasianmorgrem/morgrem_varitasian_alpha.png",
+        "varitas/varitasianmorgrem/morgrem_varitasian_shiny.png",
+        "varitas/varitasianmorgrem/varitasianmorgrem.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
