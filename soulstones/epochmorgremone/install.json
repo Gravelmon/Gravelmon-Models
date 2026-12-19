@@ -1,6 +1,14 @@
 {
   "files": {
     "164_morgrem_epochtwo.json": "assets/cobblemon/bedrock/species/additional_forms/164_morgrem_epochtwo.json",
-    "epochmorgremone.png": "assets/cobblemon/textures/pokemon/soulstones/epochmorgremone.png"
+    "epochmorgremone.png": "assets/cobblemon/textures/pokemon/soulstones/epochmorgremone.png",
+    "morgrem_epochone.png": "assets/cobblemon/textures/pokemon/soulstones/epochmorgremone/morgrem_epochone.png",
+    "morgrem_epochone_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochmorgremone/morgrem_epochone_alpha.png",
+    "morgrem_epochone_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochmorgremone/morgrem_epochone_emissive.png",
+    "morgrem_epochone_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochmorgremone/morgrem_epochone_shiny.png",
+    "morgrem_epochone_shiny_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochmorgremone/morgrem_epochone_shiny_emissive.png",
+    "soulstones_epochmorgremone.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochmorgremone.animation.json",
+    "soulstones_epochmorgremone.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochmorgremone.geo.json",
+    "soulstones_epochmorgremone.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochmorgremone.json"
   }
 }
