@@ -1,15 +1,20 @@
 {
   "species": "cobblemon:croconaw",
-  "order": 173,
+  "order": 164,
   "variations": [
     {
       "aspects": [
         "epochtwo"
       ],
-      "model": "cobblemon:cutout_gravelmon_47_by_55.geo",
-      "poser": "cobblemon:cutout_gravelmon_47_by_55",
-      "texture": "cobblemon:textures/pokemon/soulstones/epochcroconawone.png",
+      "poser": "cobblemon:soulstones_epochcroconawone",
+      "model": "cobblemon:soulstones_epochcroconawone.geo",
+      "texture": "cobblemon:textures/pokemon/soulstones/epochcroconawone/croconaw_epochone.png",
       "layers": [
+        {
+          "name": "flame",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochcroconawone/croconaw_epochone_emissive.png",
+          "emissive": true
+        },
         {
           "name": "emissive"
         },
@@ -26,13 +31,37 @@
           "name": "emissive2"
         },
         {
-          "name": "flame"
-        },
-        {
           "name": "glow"
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "epochtwo"
+      ],
+      "texture": "cobblemon:textures/pokemon/soulstones/epochcroconawone/croconaw_epochone_shiny.png",
+      "layers": [
+        {
+          "name": "flame",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochcroconawone/croconaw_epochone_shiny_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "epochtwo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochcroconawone/croconaw_epochone_alpha.png",
+          "emissive": true
         }
       ]
     }

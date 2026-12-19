@@ -1,6 +1,14 @@
 {
   "files": {
     "164_croconaw_epochtwo.json": "assets/cobblemon/bedrock/species/additional_forms/164_croconaw_epochtwo.json",
-    "epochcroconawone.png": "assets/cobblemon/textures/pokemon/soulstones/epochcroconawone.png"
+    "croconaw_epochone.png": "assets/cobblemon/textures/pokemon/soulstones/epochcroconawone/croconaw_epochone.png",
+    "croconaw_epochone_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochcroconawone/croconaw_epochone_alpha.png",
+    "croconaw_epochone_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochcroconawone/croconaw_epochone_emissive.png",
+    "croconaw_epochone_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochcroconawone/croconaw_epochone_shiny.png",
+    "croconaw_epochone_shiny_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochcroconawone/croconaw_epochone_shiny_emissive.png",
+    "epochcroconawone.png": "assets/cobblemon/textures/pokemon/soulstones/epochcroconawone.png",
+    "soulstones_epochcroconawone.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochcroconawone.animation.json",
+    "soulstones_epochcroconawone.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochcroconawone.geo.json",
+    "soulstones_epochcroconawone.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochcroconawone.json"
   }
 }
