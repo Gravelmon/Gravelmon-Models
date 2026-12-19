@@ -1,0 +1,182 @@
+{
+  "portraitScale": 1.4,
+  "portraitTranslation": [
+    -0.15,
+    0.4,
+    0
+  ],
+  "profileScale": 0.65,
+  "profileTranslation": [
+    0,
+    0.8,
+    0
+  ],
+  "headBone": "head",
+  "rootBone": "totodile",
+  "poses": {
+    "sleeping": {
+      "condition": "{ !it.isInWater }",
+      "poseTypes": [
+        "sleep"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'sleep_quirk')"
+      ],
+      "animations": [
+        "q.bedrock('soulstones_epochtotodileone', 'sleep')"
+      ]
+    },
+    "water_sleeping": {
+      "condition": "{ it.isInWater }",
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('soulstones_epochtotodileone', 'water_sleep')"
+      ]
+    },
+    "standing": {
+      "isBattle": false,
+      "condition": "{ !it.isBattling && !it.isInWater && !it.isUnderWater }",
+      "poseTypes": [
+        "profile",
+        "portrait",
+        "stand",
+        "none"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'blink')",
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'bitey_quirk')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochtotodileone', 'ground_idle')"
+      ],
+      "transformTicks": 10
+    },
+    "walk": {
+      "isUnderWater": false,
+      "condition": "{ !it.isInWater && !it.isUnderWater }",
+      "poseTypes": [
+        "walk"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochtotodileone', 'ground_walk')"
+      ],
+      "transformTicks": 10
+    },
+    "floating": {
+      "isUnderWater": true,
+      "condition": "{ it.isUnderWater }",
+      "poseTypes": [
+        "float"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochtotodileone', 'water_idle')"
+      ],
+      "transformTicks": 10
+    },
+    "swimming": {
+      "isUnderWater": true,
+      "condition": "{ it.isUnderWater }",
+      "poseTypes": [
+        "swim"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochtotodileone', 'water_swim')"
+      ],
+      "transformTicks": 10
+    },
+    "battle_idle": {
+      "isBattle": true,
+      "condition": "{ it.isBattling && !it.isInWater }",
+      "poseTypes": [
+        "stand",
+        "float",
+        "hover"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochtotodileone', 'battle_idle')"
+      ],
+      "transformTicks": 10
+    },
+    "surface_idle": {
+      "isUnderWater": false,
+      "condition": "{ !it.isUnderWater && it.isInWater }",
+      "poseTypes": [
+        "stand",
+        "float",
+        "hover"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochtotodileone', 'surfacewater_idle')"
+      ]
+    },
+    "surface_swim": {
+      "isUnderWater": false,
+      "condition": "{ !it.isUnderWater && it.isInWater }",
+      "poseTypes": [
+        "walk",
+        "swim",
+        "fly"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochtotodileone', 'surfacewater_swim')"
+      ]
+    },
+    "shoulder_left": {
+      "poseTypes": [
+        "shoulder_left"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'blink')",
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'bitey_quirk')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochtotodileone', 'shoulder_left')"
+      ]
+    },
+    "shoulder_right": {
+      "poseTypes": [
+        "shoulder_right"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'blink')",
+        "q.bedrock_quirk('soulstones_epochtotodileone', 'bitey_quirk')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochtotodileone', 'shoulder_right')"
+      ]
+    }
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('soulstones_epochtotodileone', 'cry')",
+    "faint": "q.bedrock_stateful('soulstones_epochtotodileone', 'faint')"
+  }
+}
