@@ -1,6 +1,18 @@
 {
   "files": {
     "164_totodile_epochtwo.json": "assets/cobblemon/bedrock/species/additional_forms/164_totodile_epochtwo.json",
-    "epochtotodileone.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone.png"
+    "epochtotodileone.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone.png",
+    "soulstones_epochtotodileone.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochtotodileone.animation.json",
+    "soulstones_epochtotodileone.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochtotodileone.geo.json",
+    "soulstones_epochtotodileone.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochtotodileone.json",
+    "totodile_epochone.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone/totodile_epochone.png",
+    "totodile_epochone_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone/totodile_epochone_alpha.png",
+    "totodile_epochone_flame__totodile_epochone_flame1.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone/totodile_epochone_flame/totodile_epochone_flame1.png",
+    "totodile_epochone_flame__totodile_epochone_flame1_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone/totodile_epochone_flame/totodile_epochone_flame1_shiny.png",
+    "totodile_epochone_flame__totodile_epochone_flame2.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone/totodile_epochone_flame/totodile_epochone_flame2.png",
+    "totodile_epochone_flame__totodile_epochone_flame2_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone/totodile_epochone_flame/totodile_epochone_flame2_shiny.png",
+    "totodile_epochone_flame__totodile_epochone_flame3.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone/totodile_epochone_flame/totodile_epochone_flame3.png",
+    "totodile_epochone_flame__totodile_epochone_flame3_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone/totodile_epochone_flame/totodile_epochone_flame3_shiny.png",
+    "totodile_epochone_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochtotodileone/totodile_epochone_shiny.png"
   }
 }

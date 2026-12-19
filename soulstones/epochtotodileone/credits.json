@@ -1,0 +1,43 @@
+{
+  "game": "pokemon",
+  "pokemon": "totodile",
+  "entries": [
+    {
+      "formAspects": [
+        "epochtwo"
+      ],
+      "inheritsFrom": {
+        "pokemon": "totodile",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-19T12:23:49.566Z",
+      "models": [
+        "soulstones/epochtotodileone/soulstones_epochtotodileone.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochtotodileone/soulstones_epochtotodileone.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochtotodileone/totodile_epochone.png",
+        "soulstones/epochtotodileone/totodile_epochone_alpha.png",
+        "soulstones/epochtotodileone/totodile_epochone_flame__totodile_epochone_flame1.png",
+        "soulstones/epochtotodileone/totodile_epochone_flame__totodile_epochone_flame1_shiny.png",
+        "soulstones/epochtotodileone/totodile_epochone_flame__totodile_epochone_flame2.png",
+        "soulstones/epochtotodileone/totodile_epochone_flame__totodile_epochone_flame2_shiny.png",
+        "soulstones/epochtotodileone/totodile_epochone_flame__totodile_epochone_flame3.png",
+        "soulstones/epochtotodileone/totodile_epochone_flame__totodile_epochone_flame3_shiny.png",
+        "soulstones/epochtotodileone/totodile_epochone_shiny.png",
+        "soulstones/epochtotodileone/epochtotodileone.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
