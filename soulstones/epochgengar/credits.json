@@ -1,0 +1,42 @@
+{
+  "game": "pokemon",
+  "pokemon": "gengar",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "gengar",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-19T21:50:44.058Z",
+      "models": [
+        "soulstones/epochgengar/soulstones_epochgengar.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochgengar/soulstones_epochgengar.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochgengar/texture__epochgengar.png",
+        "soulstones/epochgengar/epochgengar_alpha.png",
+        "soulstones/epochgengar/epochgengar_emissives.png",
+        "soulstones/epochgengar/epochgengar_pokemopolis.png",
+        "soulstones/epochgengar/epochgengar_shiny.png",
+        "soulstones/epochgengar/epochgengar_shiny_emissives.png",
+        "soulstones/epochgengar/epochgengar.png"
+      ],
+      "sounds": [
+        "soulstones/epochgengar/epochgengar_cry.ogg"
+      ]
+    }
+  ]
+}

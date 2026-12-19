@@ -1,6 +1,16 @@
 {
   "files": {
     "164_gengar_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_gengar_epoch.json",
-    "epochgengar.png": "assets/cobblemon/textures/pokemon/soulstones/epochgengar.png"
+    "epochgengar.png": "assets/cobblemon/textures/pokemon/soulstones/epochgengar.png",
+    "epochgengar_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochgengar/epochgengar_alpha.png",
+    "epochgengar_cry.ogg": "assets/gravelmon/sounds/pokemon/soulstones/epochgengar_cry.ogg",
+    "epochgengar_emissives.png": "assets/cobblemon/textures/pokemon/soulstones/epochgengar/epochgengar_emissives.png",
+    "epochgengar_pokemopolis.png": "assets/cobblemon/textures/pokemon/soulstones/epochgengar/epochgengar_pokemopolis.png",
+    "epochgengar_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochgengar/epochgengar_shiny.png",
+    "epochgengar_shiny_emissives.png": "assets/cobblemon/textures/pokemon/soulstones/epochgengar/epochgengar_shiny_emissives.png",
+    "soulstones_epochgengar.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochgengar.animation.json",
+    "soulstones_epochgengar.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochgengar.geo.json",
+    "soulstones_epochgengar.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochgengar.json",
+    "texture__epochgengar.png": "assets/cobblemon/textures/pokemon/soulstones/epochgengar/epochgengar.png"
   }
 }

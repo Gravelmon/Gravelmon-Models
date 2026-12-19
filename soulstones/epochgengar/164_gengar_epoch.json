@@ -1,17 +1,23 @@
 {
   "species": "cobblemon:gengar",
-  "order": 173,
+  "order": 164,
   "variations": [
     {
       "aspects": [
         "epoch"
       ],
-      "model": "cobblemon:cutout_gravelmon_74_by_70.geo",
-      "poser": "cobblemon:cutout_gravelmon_74_by_70",
-      "texture": "cobblemon:textures/pokemon/soulstones/epochgengar.png",
+      "poser": "cobblemon:soulstones_epochgengar",
+      "model": "cobblemon:soulstones_epochgengar.geo",
+      "texture": "cobblemon:textures/pokemon/soulstones/epochgengar/epochgengar.png",
       "layers": [
         {
-          "name": "emissive"
+          "name": "pokemopolis"
+        },
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochgengar/epochgengar_emissives.png",
+          "emissive": true,
+          "translucent": true
         },
         {
           "name": "transparentEmissive"
@@ -33,6 +39,45 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "epoch"
+      ],
+      "texture": "cobblemon:textures/pokemon/soulstones/epochgengar/epochgengar_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochgengar/epochgengar_shiny_emissives.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "epoch"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochgengar/epochgengar_alpha.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "color-green",
+        "epoch"
+      ],
+      "layers": [
+        {
+          "name": "pokemopolis",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochgengar/epochgengar_pokemopolis.png"
         }
       ]
     }

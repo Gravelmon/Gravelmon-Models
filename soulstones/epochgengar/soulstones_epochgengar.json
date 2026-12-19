@@ -1,0 +1,44 @@
+{
+  "portraitScale": 1.1,
+  "portraitTranslation": [
+    -0.3,
+    0.55,
+    0
+  ],
+  "profileScale": 0.6,
+  "profileTranslation": [
+    0,
+    0.77,
+    0
+  ],
+  "rootBone": "gengar",
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "stand",
+        "float",
+        "hover",
+        "profile",
+        "portrait",
+        "none"
+      ],
+      "animations": [
+        "q.bedrock('soulstones_epochgengar', 'ground_idle')"
+      ]
+    },
+    "walk": {
+      "poseTypes": [
+        "walk",
+        "swim",
+        "fly"
+      ],
+      "animations": [
+        "BipedWalkAnimation(this, periodMultiplier = 1.0F, amplitudeMultiplier = 0.9f)",
+        "q.bedrock('soulstones_epochgengar', 'ground_idle')"
+      ]
+    }
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('soulstones_epochgengar', 'cry')"
+  }
+}
