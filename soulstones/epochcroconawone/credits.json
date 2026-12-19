@@ -1,0 +1,39 @@
+{
+  "game": "pokemon",
+  "pokemon": "croconaw",
+  "entries": [
+    {
+      "formAspects": [
+        "epochtwo"
+      ],
+      "inheritsFrom": {
+        "pokemon": "croconaw",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-19T12:37:02.137Z",
+      "models": [
+        "soulstones/epochcroconawone/soulstones_epochcroconawone.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochcroconawone/soulstones_epochcroconawone.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochcroconawone/croconaw_epochone.png",
+        "soulstones/epochcroconawone/croconaw_epochone_alpha.png",
+        "soulstones/epochcroconawone/croconaw_epochone_emissive.png",
+        "soulstones/epochcroconawone/croconaw_epochone_shiny.png",
+        "soulstones/epochcroconawone/croconaw_epochone_shiny_emissive.png",
+        "soulstones/epochcroconawone/epochcroconawone.png"
+      ],
+      "sounds": []
+    }
+  ]
+}

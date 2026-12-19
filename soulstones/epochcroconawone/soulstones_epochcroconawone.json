@@ -1,0 +1,149 @@
+{
+  "portraitScale": 1.3,
+  "portraitTranslation": [
+    -0.2,
+    1,
+    0
+  ],
+  "profileScale": 0.52,
+  "profileTranslation": [
+    -0.05,
+    1,
+    0
+  ],
+  "headBone": "head",
+  "rootBone": "croconaw",
+  "poses": {
+    "sleeping": {
+      "condition": "{ !it.isInWater }",
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('soulstones_epochcroconawone', 'sleep')"
+      ]
+    },
+    "water_sleeping": {
+      "condition": "{ it.isInWater }",
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('soulstones_epochcroconawone', 'water_sleep')"
+      ]
+    },
+    "standing": {
+      "isBattle": false,
+      "condition": "{ !it.isBattling && !it.isInWater && !it.isUnderWater }",
+      "poseTypes": [
+        "profile",
+        "portrait",
+        "stand",
+        "none"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochcroconawone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochcroconawone', 'ground_idle')"
+      ]
+    },
+    "walk": {
+      "isUnderWater": false,
+      "condition": "{ !it.isInWater && !it.isUnderWater }",
+      "poseTypes": [
+        "walk"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochcroconawone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochcroconawone', 'ground_walk')"
+      ]
+    },
+    "floating": {
+      "isUnderWater": true,
+      "condition": "{ it.isUnderWater }",
+      "poseTypes": [
+        "float"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochcroconawone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochcroconawone', 'water_idle')"
+      ]
+    },
+    "swimming": {
+      "isUnderWater": true,
+      "condition": "{ it.isUnderWater }",
+      "poseTypes": [
+        "swim"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochcroconawone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochcroconawone', 'water_swim')"
+      ],
+      "transformTicks": 10
+    },
+    "battle_idle": {
+      "isBattle": true,
+      "condition": "{ it.isBattling && !it.isInWater }",
+      "poseTypes": [
+        "stand",
+        "float",
+        "hover"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochcroconawone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochcroconawone', 'battle_idle')"
+      ],
+      "transformTicks": 10
+    },
+    "surface_idle": {
+      "isUnderWater": false,
+      "condition": "{ !it.isUnderWater && it.isInWater }",
+      "poseTypes": [
+        "stand",
+        "float",
+        "hover"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochcroconawone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochcroconawone', 'surfacewater_idle')"
+      ]
+    },
+    "surface_swim": {
+      "isUnderWater": false,
+      "condition": "{ !it.isUnderWater && it.isInWater }",
+      "poseTypes": [
+        "walk",
+        "swim",
+        "fly"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epochcroconawone', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epochcroconawone', 'surfacewater_swim')"
+      ]
+    }
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('soulstones_epochcroconawone', 'cry')",
+    "faint": "q.bedrock_stateful('soulstones_epochcroconawone', 'faint')"
+  }
+}
