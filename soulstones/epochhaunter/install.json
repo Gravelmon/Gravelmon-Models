@@ -1,6 +1,13 @@
 {
   "files": {
     "164_haunter_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_haunter_epoch.json",
-    "epochhaunter.png": "assets/cobblemon/textures/pokemon/soulstones/epochhaunter.png"
+    "epochhaunter.png": "assets/cobblemon/textures/pokemon/soulstones/epochhaunter.png",
+    "epochhaunter_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochhaunter/epochhaunter_alpha.png",
+    "epochhaunter_cry.ogg": "assets/gravelmon/sounds/pokemon/soulstones/epochhaunter_cry.ogg",
+    "epochhaunter_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochhaunter/epochhaunter_shiny.png",
+    "soulstones_epochhaunter.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochhaunter.animation.json",
+    "soulstones_epochhaunter.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochhaunter.geo.json",
+    "soulstones_epochhaunter.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochhaunter.json",
+    "texture__epochhaunter.png": "assets/cobblemon/textures/pokemon/soulstones/epochhaunter/epochhaunter.png"
   }
 }
