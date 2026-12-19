@@ -1,0 +1,41 @@
+{
+  "game": "pokemon",
+  "pokemon": "ninetales",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "ninetales",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-18T21:27:20.454Z",
+      "models": [
+        "soulstones/epochninetales/soulstones_epochninetales.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochninetales/soulstones_epochninetales.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochninetales/texture__epochninetales.png",
+        "soulstones/epochninetales/epochninetales_alpha.png",
+        "soulstones/epochninetales/epochninetales_emissive.png",
+        "soulstones/epochninetales/epochninetales_shiny.png",
+        "soulstones/epochninetales/epochninetales_shiny_emissive.png",
+        "soulstones/epochninetales/epochninetales.png"
+      ],
+      "sounds": [
+        "soulstones/epochninetales/epochninetales_cry.ogg"
+      ]
+    }
+  ]
+}

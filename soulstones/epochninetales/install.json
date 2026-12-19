@@ -1,6 +1,15 @@
 {
   "files": {
     "164_ninetales_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_ninetales_epoch.json",
-    "epochninetales.png": "assets/cobblemon/textures/pokemon/soulstones/epochninetales.png"
+    "epochninetales.png": "assets/cobblemon/textures/pokemon/soulstones/epochninetales.png",
+    "epochninetales_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochninetales/epochninetales_alpha.png",
+    "epochninetales_cry.ogg": "assets/gravelmon/sounds/pokemon/soulstones/epochninetales_cry.ogg",
+    "epochninetales_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochninetales/epochninetales_emissive.png",
+    "epochninetales_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochninetales/epochninetales_shiny.png",
+    "epochninetales_shiny_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochninetales/epochninetales_shiny_emissive.png",
+    "soulstones_epochninetales.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochninetales.animation.json",
+    "soulstones_epochninetales.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochninetales.geo.json",
+    "soulstones_epochninetales.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochninetales.json",
+    "texture__epochninetales.png": "assets/cobblemon/textures/pokemon/soulstones/epochninetales/epochninetales.png"
   }
 }

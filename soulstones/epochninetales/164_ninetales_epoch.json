@@ -1,20 +1,23 @@
 {
   "species": "cobblemon:ninetales",
-  "order": 173,
+  "order": 164,
   "variations": [
     {
       "aspects": [
         "epoch"
       ],
-      "model": "cobblemon:cutout_gravelmon_74_by_69.geo",
-      "poser": "cobblemon:cutout_gravelmon_74_by_69",
-      "texture": "cobblemon:textures/pokemon/soulstones/epochninetales.png",
+      "poser": "cobblemon:soulstones_epochninetales",
+      "model": "cobblemon:soulstones_epochninetales.geo",
+      "texture": "cobblemon:textures/pokemon/soulstones/epochninetales/epochninetales.png",
       "layers": [
         {
-          "name": "emissive"
+          "name": "transparentEmissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochninetales/epochninetales_emissive.png",
+          "emissive": true,
+          "translucent": true
         },
         {
-          "name": "transparentEmissive"
+          "name": "emissive"
         },
         {
           "name": "tail"
@@ -33,6 +36,35 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "epoch"
+      ],
+      "texture": "cobblemon:textures/pokemon/soulstones/epochninetales/epochninetales_shiny.png",
+      "layers": [
+        {
+          "name": "transparentEmissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochninetales/epochninetales_shiny_emissive.png",
+          "emissive": true,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "epoch"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/soulstones/epochninetales/epochninetales_alpha.png",
+          "emissive": true,
+          "translucent": true
         }
       ]
     }
