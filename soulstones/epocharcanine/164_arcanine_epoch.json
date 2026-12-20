@@ -15,7 +15,9 @@
           "emissive": true
         },
         {
-          "name": "emissive"
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/soulstones/epocharcanine/arcanine_epoch_emissive.png",
+          "emissive": true
         },
         {
           "name": "transparentEmissive"
