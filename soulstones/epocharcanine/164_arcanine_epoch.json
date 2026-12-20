@@ -6,10 +6,14 @@
       "aspects": [
         "epoch"
       ],
-      "model": "cobblemon:cutout_gravelmon_76_by_75.geo",
-      "poser": "cobblemon:cutout_gravelmon_76_by_75",
-      "texture": "cobblemon:textures/pokemon/soulstones/epocharcanine.png",
+      "poser": "cobblemon:soulstones_epocharcanine",
+      "model": "cobblemon:soulstones_epocharcanine.geo",
+      "texture": "cobblemon:textures/pokemon/soulstones/epocharcanine/textures/pokemon/arcanine_epoch/arcanine_epoch.png",
       "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/soulstones/epocharcanine/arcanine_epoch_emissive.png",
+          "emissive": true
+        },
         {
           "name": "emissive"
         },
@@ -33,6 +37,31 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "epoch"
+      ],
+      "texture": "cobblemon:textures/pokemon/soulstones/epocharcanine/textures/pokemon/arcanine_epoch/arcanine_epoch_shiny.png",
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/soulstones/epocharcanine/arcanine_epoch_emissive_shiny.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "epoch"
+      ],
+      "layers": [
+        {
+          "name": "alpha",
+          "texture": "cobblemon:textures/pokemon/soulstones/epocharcanine/arcanine_epoch_alpha.png"
         }
       ]
     }

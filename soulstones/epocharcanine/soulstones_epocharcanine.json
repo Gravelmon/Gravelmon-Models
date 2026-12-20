@@ -1,0 +1,163 @@
+{
+  "portraitScale": 1.37,
+  "portraitTranslation": [
+    -0.58,
+    1.21,
+    0
+  ],
+  "profileScale": 0.58,
+  "profileTranslation": [
+    0,
+    0.89,
+    0
+  ],
+  "rootBone": "arcanine",
+  "firstPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.45,
+      0
+    ]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.35,
+      0
+    ],
+    "seat_1_reverse": [
+      0,
+      0.35,
+      0
+    ]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [
+      0,
+      0.35,
+      0
+    ],
+    "seat_1_reverse": [
+      0,
+      0.35,
+      0
+    ]
+  },
+  "poses": {
+    "battle-standing": {
+      "isBattle": true,
+      "poseTypes": [
+        "stand"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epocharcanine', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epocharcanine', 'battle_idle')"
+      ]
+    },
+    "jump": {
+      "condition": "q.in_air",
+      "poseTypes": [
+        "stand",
+        "walk"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epocharcanine', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epocharcanine', 'ride_jump')"
+      ],
+      "transformTicks": 3,
+      "transformToTicks": 3
+    },
+    "standing": {
+      "isBattle": false,
+      "condition": "!q.in_air",
+      "poseTypes": [
+        "stand",
+        "float",
+        "none",
+        "portrait",
+        "profile"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epocharcanine', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epocharcanine', 'ground_idle')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('soulstones_epocharcanine', 'ride_ground_walk')"
+        }
+      ]
+    },
+    "running": {
+      "isBattle": false,
+      "condition": "!q.in_air && q.is_sprinting",
+      "poseTypes": [
+        "walk"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epocharcanine', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epocharcanine', 'ground_run')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('soulstones_epocharcanine', 'ride_ground_run')"
+        }
+      ]
+    },
+    "walking": {
+      "condition": "!q.in_air && !q.is_sprinting",
+      "poseTypes": [
+        "walk",
+        "swim"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('soulstones_epocharcanine', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('soulstones_epocharcanine', 'ground_walk')",
+        {
+          "condition": "q.is_ridden",
+          "animation": "q.bedrock('soulstones_epocharcanine', 'ride_ground_walk')"
+        }
+      ]
+    },
+    "battle-sleep": {
+      "isBattle": true,
+      "poseTypes": [
+        "sleep"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('soulstones_epocharcanine', 'cry')"
+      },
+      "animations": [
+        "q.bedrock('soulstones_epocharcanine', 'sleep')"
+      ]
+    },
+    "sleep": {
+      "isBattle": false,
+      "poseTypes": [
+        "sleep"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('soulstones_epocharcanine', 'cry')"
+      },
+      "animations": [
+        "q.bedrock('soulstones_epocharcanine', 'wild_sleep')"
+      ]
+    }
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('soulstones_epocharcanine', 'cry')",
+    "recoil": "q.bedrock_stateful('soulstones_epocharcanine', 'recoil')"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "game": "pokemon",
+  "pokemon": "arcanine",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "arcanine",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "RobinDeFloof"
+      },
+      "contributors": [
+        {
+          "login": "RobinDeFloof"
+        }
+      ],
+      "submittedAt": "2026-12-20T01:18:03.106Z",
+      "models": [
+        "soulstones/epocharcanine/soulstones_epocharcanine.geo.json"
+      ],
+      "animations": [
+        "soulstones/epocharcanine/soulstones_epocharcanine.animation.json"
+      ],
+      "textures": [
+        "soulstones/epocharcanine/textures__pokemon__arcanine_epoch__arcanine_epoch.png",
+        "soulstones/epocharcanine/arcanine_epoch_alpha.png",
+        "soulstones/epocharcanine/arcanine_epoch_emissive.png",
+        "soulstones/epocharcanine/arcanine_epoch_emissive_shiny.png",
+        "soulstones/epocharcanine/textures__pokemon__arcanine_epoch__arcanine_epoch_shiny.png",
+        "soulstones/epocharcanine/epocharcanine.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
