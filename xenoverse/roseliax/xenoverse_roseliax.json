@@ -1,0 +1,80 @@
+{
+  "portraitScale": 2.24,
+  "portraitTranslation": [
+    -0.26,
+    -0.07,
+    0
+  ],
+  "profileScale": 0.6,
+  "profileTranslation": [
+    0,
+    0.82,
+    0
+  ],
+  "headBone": "head",
+  "rootBone": "roselia",
+  "poses": {
+    "sleep": {
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('xenoverse_roseliax', 'sleep')"
+      ]
+    },
+    "standing": {
+      "isBattle": false,
+      "condition": "{ !it.isBattling }",
+      "poseTypes": [
+        "stand",
+        "float",
+        "hover",
+        "profile",
+        "portrait",
+        "none"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('xenoverse_roseliax', 'blink')",
+        "q.bedrock_quirk('xenoverse_roseliax', 'quirk_idle')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('xenoverse_roseliax', 'ground_idle')"
+      ]
+    },
+    "walk": {
+      "poseTypes": [
+        "walk",
+        "swim",
+        "fly"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('xenoverse_roseliax', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('xenoverse_roseliax', 'ground_walk')"
+      ]
+    },
+    "battle_idle": {
+      "isBattle": true,
+      "condition": "{ it.isBattling }",
+      "poseTypes": [
+        "stand",
+        "float",
+        "hover"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('xenoverse_roseliax', 'blink')",
+        "q.bedrock_quirk('xenoverse_roseliax', 'quirk_idle')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('xenoverse_roseliax', 'battle_idle')"
+      ]
+    }
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('xenoverse_roseliax', 'cry')"
+  }
+}

@@ -2,6 +2,13 @@
   "files": {
     "25_roselia_x.json": "assets/cobblemon/bedrock/species/additional_forms/25_roselia_x.json",
     "roselia_x_cry.ogg": "assets/gravelmon/sounds/pokemon/xenoverse/roselia_x_cry.ogg",
-    "roseliax.png": "assets/cobblemon/textures/pokemon/xenoverse/roseliax.png"
+    "roseliax.png": "assets/cobblemon/textures/pokemon/xenoverse/roseliax.png",
+    "roseliax_alpha.png": "assets/cobblemon/textures/pokemon/xenoverse/roseliax/roseliax_alpha.png",
+    "roseliax_cry.ogg": "assets/gravelmon/sounds/pokemon/xenoverse/roseliax_cry.ogg",
+    "roseliax_shiny.png": "assets/cobblemon/textures/pokemon/xenoverse/roseliax/roseliax_shiny.png",
+    "texture__roseliax.png": "assets/cobblemon/textures/pokemon/xenoverse/roseliax/roseliax.png",
+    "xenoverse_roseliax.animation.json": "assets/cobblemon/bedrock/pokemon/animations/xenoverse_roseliax.animation.json",
+    "xenoverse_roseliax.geo.json": "assets/cobblemon/bedrock/pokemon/models/xenoverse_roseliax.geo.json",
+    "xenoverse_roseliax.json": "assets/cobblemon/bedrock/pokemon/posers/xenoverse_roseliax.json"
   }
 }
