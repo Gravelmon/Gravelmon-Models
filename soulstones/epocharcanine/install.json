@@ -1,6 +1,14 @@
 {
   "files": {
     "164_arcanine_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_arcanine_epoch.json",
-    "epocharcanine.png": "assets/cobblemon/textures/pokemon/soulstones/epocharcanine.png"
+    "arcanine_epoch_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epocharcanine/arcanine_epoch_alpha.png",
+    "arcanine_epoch_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epocharcanine/arcanine_epoch_emissive.png",
+    "arcanine_epoch_emissive_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epocharcanine/arcanine_epoch_emissive_shiny.png",
+    "epocharcanine.png": "assets/cobblemon/textures/pokemon/soulstones/epocharcanine.png",
+    "soulstones_epocharcanine.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epocharcanine.animation.json",
+    "soulstones_epocharcanine.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epocharcanine.geo.json",
+    "soulstones_epocharcanine.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epocharcanine.json",
+    "textures__pokemon__arcanine_epoch__arcanine_epoch.png": "assets/cobblemon/textures/pokemon/soulstones/epocharcanine/textures/pokemon/arcanine_epoch/arcanine_epoch.png",
+    "textures__pokemon__arcanine_epoch__arcanine_epoch_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epocharcanine/textures/pokemon/arcanine_epoch/arcanine_epoch_shiny.png"
   }
 }
