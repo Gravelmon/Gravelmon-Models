@@ -30,7 +30,7 @@
     "sleeping": {
       "poseName": "sleeping",
       "animations": [
-        "q.bedrock('blazing_emerald_chrysalix', 'resting')",
+        "q.bedrock('blazing_emerald_chrysalix', 'sleep')",
         "q.bedrock('blazing_emerald_chrysalix', 'sleep')"
       ],
       "poseTypes": [

@@ -2,9 +2,9 @@
   "animations": {
     "air_physical": "q.bedrock_primary('deltacharizard_mega', 'air_physical', q.curve('symmetrical_wide'))",
     "air_special": "q.bedrock_primary('deltacharizard_mega', 'air_special', q.curve('symmetrical_wide'))",
-    "cry": "q.bedrock_stateful('null', 'cry')",
+    "cry": "q.bedrock_stateful('deltacharizard_mega', 'cry')",
     "physical": "q.bedrock_primary('deltacharizard_mega', 'physical', q.curve('symmetrical_wide'))",
-    "recoil": "q.bedrock_stateful('null', 'recoil')",
+    "recoil": "q.bedrock_stateful('deltacharizard_mega', 'recoil')",
     "special": "q.bedrock_primary('deltacharizard_mega', 'special', q.curve('symmetrical_wide'))",
     "status": "q.bedrock_primary('deltacharizard_mega', 'status', q.curve('symmetrical_wide'))"
   },

@@ -111,7 +111,5 @@
       ]
     }
   },
-  "animations": {
-    "cry": "q.bedrock_stateful('blazing_emerald_hoenniantynamo', 'cry')"
-  }
+  "animations": {}
 }

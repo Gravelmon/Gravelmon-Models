@@ -59,7 +59,7 @@
       "animations": [
         "q.look('head', 1, 0, 10, -20)",
         "q.look('leaf_front', 1, 0, 0, -13)",
-        "q.bedrock('deltavenusaur', 'ride_jump')",
+        "q.bedrock('venusaur', 'ride_jump')",
         {
           "condition": "q.is_holding_item",
           "animation": "q.bedrock('venusaur', 'hold_item')"

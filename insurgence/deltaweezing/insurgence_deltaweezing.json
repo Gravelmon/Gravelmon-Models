@@ -13,7 +13,6 @@
   ],
   "rootBone": "weezing",
   "animations": {
-    "faint": "q.bedrock_primary('weezing', 'faint')",
     "cry": "q.bedrock_stateful('weezing', 'cry')",
     "recoil": "q.bedrock_stateful('weezing', 'recoil')",
     "physical": "q.bedrock_primary('weezing', 'physical', q.curve('symmetrical_wide'))",
@@ -65,7 +64,7 @@
       "namedAnimations": {
         "cry": "q.bedrock_stateful('dummy', 'cry')"
       },
-      "animations": ["q.bedrock('weezing', 'battle-sleep')"]
+      "animations": ["q.bedrock('weezing', 'battle_sleep')"]
     },
     "sleep": {
       "poseTypes": ["SLEEP"],

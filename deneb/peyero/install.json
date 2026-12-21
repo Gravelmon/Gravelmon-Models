@@ -1,6 +1,7 @@
 {
   "files": {
     "0_peyero_base.json": "assets/cobblemon/bedrock/species/deneb/0_peyero_base.json",
+    "deneb_peyero.animation.json": "assets/cobblemon/bedrock/pokemon/animations/deneb_peyero.animation.json",
     "deneb_peyero.geo.json": "assets/cobblemon/bedrock/pokemon/models/deneb_peyero.geo.json",
     "deneb_peyero.json": "assets/cobblemon/bedrock/pokemon/posers/deneb_peyero.json",
     "peyero.png": "assets/cobblemon/textures/pokemon/deneb/peyero.png",
