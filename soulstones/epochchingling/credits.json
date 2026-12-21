@@ -1,0 +1,41 @@
+{
+  "game": "pokemon",
+  "pokemon": "chingling",
+  "entries": [
+    {
+      "formAspects": [
+        "epoch"
+      ],
+      "inheritsFrom": {
+        "pokemon": "chingling",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-21T00:00:51.560Z",
+      "models": [
+        "soulstones/epochchingling/soulstones_epochchingling.geo.json"
+      ],
+      "animations": [
+        "soulstones/epochchingling/soulstones_epochchingling.animation.json"
+      ],
+      "textures": [
+        "soulstones/epochchingling/texture__epochchingling.png",
+        "soulstones/epochchingling/epochchingling_alpha.png",
+        "soulstones/epochchingling/epochchingling_emissive.png",
+        "soulstones/epochchingling/epochchingling_shiny.png",
+        "soulstones/epochchingling/epochchingling_shiny_emissive.png",
+        "soulstones/epochchingling/epochchingling.png"
+      ],
+      "sounds": [
+        "soulstones/epochchingling/epochchingling_cry.ogg"
+      ]
+    }
+  ]
+}
