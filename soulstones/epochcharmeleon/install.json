@@ -5,6 +5,7 @@
     "charmeleon_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochcharmeleon/charmeleon_alpha.png",
     "charmeleon_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochcharmeleon/charmeleon_shiny.png",
     "epochcharmeleon.png": "assets/cobblemon/textures/pokemon/soulstones/epochcharmeleon.png",
+    "soulstones_epochcharmeleon.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochcharmeleon.animation.json",
     "soulstones_epochcharmeleon.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochcharmeleon.geo.json",
     "soulstones_epochcharmeleon.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochcharmeleon.json"
   }
