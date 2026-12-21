@@ -1,0 +1,30 @@
+{
+  "game": "nosto",
+  "pokemon": "fauxmingo",
+  "entries": [
+    {
+      "contributor": {
+        "login": "zaiwolfgang"
+      },
+      "contributors": [
+        {
+          "login": "zaiwolfgang"
+        }
+      ],
+      "submittedAt": "2026-12-21T14:57:17.852Z",
+      "models": [
+        "nosto/fauxmingo/nosto_fauxmingo.geo.json"
+      ],
+      "animations": [
+        "nosto/fauxmingo/nosto_fauxmingo.animation.json"
+      ],
+      "textures": [
+        "nosto/fauxmingo/texture__fauxmingo.png",
+        "nosto/fauxmingo/fauxmingo_alpha.png",
+        "nosto/fauxmingo/fauxmingo_shiny.png",
+        "nosto/fauxmingo/fauxmingo.png"
+      ],
+      "sounds": []
+    }
+  ]
+}

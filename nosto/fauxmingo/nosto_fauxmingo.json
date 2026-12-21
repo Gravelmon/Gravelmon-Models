@@ -1,0 +1,68 @@
+{
+  "portraitScale": 1,
+  "portraitTranslation": [
+    0,
+    0.5,
+    0
+  ],
+  "profileScale": 0.96,
+  "profileTranslation": [
+    -0.11,
+    0.35,
+    0
+  ],
+  "rootBone": "fauxmingo",
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "stand",
+        "none",
+        "portrait",
+        "profile"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_fauxmingo', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('nosto_fauxmingo', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "walk"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_fauxmingo', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('nosto_fauxmingo', 'ground_walk')"
+      ]
+    },
+    "swim": {
+      "poseTypes": [
+        "swim"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_fauxmingo', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('nosto_fauxmingo', 'water_swim')"
+      ]
+    },
+    "float": {
+      "poseTypes": [
+        "float"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_fauxmingo', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('nosto_fauxmingo', 'water_idle')"
+      ]
+    }
+  }
+}
