@@ -1,6 +1,15 @@
 {
   "files": {
     "164_chingling_epoch.json": "assets/cobblemon/bedrock/species/additional_forms/164_chingling_epoch.json",
-    "epochchingling.png": "assets/cobblemon/textures/pokemon/soulstones/epochchingling.png"
+    "epochchingling.png": "assets/cobblemon/textures/pokemon/soulstones/epochchingling.png",
+    "epochchingling_alpha.png": "assets/cobblemon/textures/pokemon/soulstones/epochchingling/epochchingling_alpha.png",
+    "epochchingling_cry.ogg": "assets/gravelmon/sounds/pokemon/soulstones/epochchingling_cry.ogg",
+    "epochchingling_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochchingling/epochchingling_emissive.png",
+    "epochchingling_shiny.png": "assets/cobblemon/textures/pokemon/soulstones/epochchingling/epochchingling_shiny.png",
+    "epochchingling_shiny_emissive.png": "assets/cobblemon/textures/pokemon/soulstones/epochchingling/epochchingling_shiny_emissive.png",
+    "soulstones_epochchingling.animation.json": "assets/cobblemon/bedrock/pokemon/animations/soulstones_epochchingling.animation.json",
+    "soulstones_epochchingling.geo.json": "assets/cobblemon/bedrock/pokemon/models/soulstones_epochchingling.geo.json",
+    "soulstones_epochchingling.json": "assets/cobblemon/bedrock/pokemon/posers/soulstones_epochchingling.json",
+    "texture__epochchingling.png": "assets/cobblemon/textures/pokemon/soulstones/epochchingling/epochchingling.png"
   }
 }
