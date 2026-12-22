@@ -1,0 +1,39 @@
+{
+  "game": "pokemon",
+  "pokemon": "roselia",
+  "entries": [
+    {
+      "formAspects": [
+        "x"
+      ],
+      "inheritsFrom": {
+        "pokemon": "roselia",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-20T22:06:33.314Z",
+      "models": [
+        "xenoverse/roseliax/xenoverse_roseliax.geo.json"
+      ],
+      "animations": [
+        "xenoverse/roseliax/xenoverse_roseliax.animation.json"
+      ],
+      "textures": [
+        "xenoverse/roseliax/texture__roseliax.png",
+        "xenoverse/roseliax/roseliax_alpha.png",
+        "xenoverse/roseliax/roseliax_shiny.png",
+        "xenoverse/roseliax/roseliax.png"
+      ],
+      "sounds": [
+        "xenoverse/roseliax/roseliax_cry.ogg"
+      ]
+    }
+  ]
+}

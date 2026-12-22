@@ -1,14 +1,14 @@
 {
   "species": "cobblemon:roselia",
-  "order": 34,
+  "order": 25,
   "variations": [
     {
       "aspects": [
         "x"
       ],
-      "model": "cobblemon:cutout_gravelmon_2_by_2.geo",
-      "poser": "cobblemon:cutout_gravelmon_2_by_2",
-      "texture": "cobblemon:textures/pokemon/xenoverse/roseliax.png",
+      "poser": "cobblemon:xenoverse_roseliax",
+      "model": "cobblemon:xenoverse_roseliax.geo",
+      "texture": "cobblemon:textures/pokemon/xenoverse/roseliax/roseliax.png",
       "layers": [
         {
           "name": "emissive"
@@ -33,6 +33,26 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "x"
+      ],
+      "texture": "cobblemon:textures/pokemon/xenoverse/roseliax/roseliax_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "x"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/xenoverse/roseliax/roseliax_alpha.png",
+          "emissive": true
         }
       ]
     }
