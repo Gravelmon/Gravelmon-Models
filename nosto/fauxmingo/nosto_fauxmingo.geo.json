@@ -254,8 +254,8 @@
           "name": "wings_closed",
           "parent": "wings",
           "pivot": [
-            0,
-            0,
+            0.5,
+            9,
             0
           ]
         },
@@ -514,9 +514,9 @@
           "name": "leftwing_open",
           "parent": "wings_open",
           "pivot": [
-            0,
-            0,
-            0
+            6.63015,
+            9.81898,
+            1.31735
           ],
           "cubes": [
             {
@@ -881,8 +881,8 @@
           "parent": "body",
           "pivot": [
             0.2,
-            15,
-            0
+            13,
+            -2
           ],
           "cubes": [
             {

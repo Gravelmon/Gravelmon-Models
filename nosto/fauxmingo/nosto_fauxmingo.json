@@ -1,14 +1,14 @@
 {
-  "portraitScale": 1,
+  "portraitScale": 1.1,
   "portraitTranslation": [
     0,
     0.5,
     0
   ],
-  "profileScale": 0.96,
+  "profileScale": 0.87,
   "profileTranslation": [
-    -0.11,
-    0.35,
+    -0.1,
+    0.5,
     0
   ],
   "rootBone": "fauxmingo",
@@ -62,6 +62,14 @@
       "animations": [
         "q.look('head')",
         "q.bedrock('nosto_fauxmingo', 'water_idle')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('nosto_fauxmingo', 'sleep')"
       ]
     }
   }
