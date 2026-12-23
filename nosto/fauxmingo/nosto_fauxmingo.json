@@ -2,13 +2,13 @@
   "portraitScale": 1.1,
   "portraitTranslation": [
     0,
-    0.5,
+    0.4,
     0
   ],
-  "profileScale": 0.87,
+  "profileScale": 0.92,
   "profileTranslation": [
-    -0.1,
-    0.5,
+    -0.08,
+    0.46,
     0
   ],
   "rootBone": "fauxmingo",
@@ -70,6 +70,17 @@
       ],
       "animations": [
         "q.bedrock('nosto_fauxmingo', 'sleep')"
+      ]
+    },
+    "walk": {
+      "poseTypes": [
+        "walk"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_fauxmingo', 'blink')"
+      ],
+      "animations": [
+        "q.bedrock('nosto_fauxmingo', 'ground_walk')"
       ]
     }
   }
