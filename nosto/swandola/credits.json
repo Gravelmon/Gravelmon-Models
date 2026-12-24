@@ -11,7 +11,8 @@
           "login": "AetherAsterisk"
         }
       ],
-      "submittedAt": "2026-12-24T23:41:34.529Z",
+      "pullRequestNumber": 100120,
+      "submittedAt": "2026-12-24T23:44:56.796Z",
       "models": [
         "nosto/swandola/nosto_swandola.geo.json"
       ],

@@ -1,14 +1,14 @@
 {
-  "portraitScale": 1.5,
+  "portraitScale": 1,
   "portraitTranslation": [
-    -0.3,
-    0.7,
+    0,
+    0,
     0
   ],
-  "profileScale": 0.67,
+  "profileScale": 1,
   "profileTranslation": [
     0,
-    0.7,
+    0,
     0
   ],
   "rootBone": "swandola",
@@ -22,9 +22,13 @@
         "profile"
       ],
       "quirks": [
-        "q.bedrock_quirk('nosto_swandola', 'blink')",
-        "q.bedrock_quirk('nosto_swandola', 'quirk2')"
+        "q.bedrock_quirk('nosto_swandola', 'blink')"
       ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')"
+      },
       "animations": [
         "q.look('head')",
         "q.bedrock('nosto_swandola', 'ground_idle')"
@@ -37,6 +41,11 @@
       "quirks": [
         "q.bedrock_quirk('nosto_swandola', 'blink')"
       ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')"
+      },
       "animations": [
         "q.look('head')",
         "q.bedrock('nosto_swandola', 'ground_walk')"
@@ -49,6 +58,13 @@
       "quirks": [
         "q.bedrock_quirk('nosto_swandola', 'blink')"
       ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')",
+        "recoil": "q.bedrock_stateful('nosto_swandola', 'water_recoil')",
+        "faint": "q.bedrock_primary('nosto_swandola', 'water_faint', q.curve('one'))"
+      },
       "animations": [
         "q.look('head')",
         "q.bedrock('nosto_swandola', 'water_swim')"
@@ -59,9 +75,15 @@
         "float"
       ],
       "quirks": [
-        "q.bedrock_quirk('nosto_swandola', 'blink')",
-        "q.bedrock_quirk('nosto_swandola', 'quirk1')"
+        "q.bedrock_quirk('nosto_swandola', 'blink')"
       ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')",
+        "recoil": "q.bedrock_stateful('nosto_swandola', 'water_recoil')",
+        "faint": "q.bedrock_primary('nosto_swandola', 'water_faint', q.curve('one'))"
+      },
       "animations": [
         "q.look('head')",
         "q.bedrock('nosto_swandola', 'water_idle')"
@@ -73,14 +95,12 @@
         "stand"
       ],
       "quirks": [
-        "q.bedrock_quirk('nosto_swandola', 'blink')",
-        "q.bedrock_quirk('nosto_swandola', 'battle_quirk')"
+        "q.bedrock_quirk('nosto_swandola', 'blink')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('nosto_swandola', 'battle_cry', q.curve('symmetrical_wide'))",
-        "physical": "q.bedrock_primary('nosto_swandola', 'physical', q.curve('symmetrical_wide'))",
-        "special": "q.bedrock_primary('nosto_swandola', 'special', q.curve('symmetrical_wide'))",
-        "status": "q.bedrock_primary('nosto_swandola', 'status', q.curve('symmetrical_wide'))"
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')"
       },
       "animations": [
         "q.look('head')",
@@ -91,31 +111,8 @@
       "poseTypes": [
         "sleep"
       ],
-      "namedAnimations": {
-        "cry": "q.bedrock_stateful('', '')"
-      },
       "animations": [
         "q.bedrock('nosto_swandola', 'sleep')"
-      ]
-    },
-    "surfacewater-battle-standing": {
-      "isBattle": true,
-      "isTouchingWater": true,
-      "isUnderWater": true,
-      "poseTypes": [
-        "float"
-      ],
-      "quirks": [
-        "q.bedrock_quirk('nosto_swandola', 'blink')",
-        "q.bedrock_quirk('nosto_swandola', 'battle_quirk')"
-      ],
-      "namedAnimations": {
-        "recoil": "q.bedrock_primary('nosto_swandola', 'water_recoil', q.curve('symmetrical_wide'))",
-        "faint": "q.bedrock_primary('nosto_swandola', 'water_faint', q.curve('symmetrical_wide'))"
-      },
-      "animations": [
-        "q.look('head')",
-        "q.bedrock('nosto_swandola', 'battle_idle')"
       ]
     }
   },
