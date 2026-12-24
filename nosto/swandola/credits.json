@@ -1,0 +1,30 @@
+{
+  "game": "nosto",
+  "pokemon": "swandola",
+  "entries": [
+    {
+      "contributor": {
+        "login": "AetherAsterisk"
+      },
+      "contributors": [
+        {
+          "login": "AetherAsterisk"
+        }
+      ],
+      "submittedAt": "2026-12-24T23:41:34.529Z",
+      "models": [
+        "nosto/swandola/nosto_swandola.geo.json"
+      ],
+      "animations": [
+        "nosto/swandola/nosto_swandola.animation.json"
+      ],
+      "textures": [
+        "nosto/swandola/texture__swandola.png",
+        "nosto/swandola/swandola_alpha.png",
+        "nosto/swandola/swandola_shiny.png",
+        "nosto/swandola/swandola.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
