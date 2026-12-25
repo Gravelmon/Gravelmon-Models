@@ -1,0 +1,32 @@
+{
+  "game": "uranium",
+  "pokemon": "nucleon",
+  "entries": [
+    {
+      "contributor": {
+        "login": "Ordeaux"
+      },
+      "contributors": [
+        {
+          "login": "Ordeaux"
+        }
+      ],
+      "submittedAt": "2026-12-25T01:00:53.376Z",
+      "models": [
+        "uranium/nucleon/uranium_nucleon.geo.json"
+      ],
+      "animations": [
+        "uranium/nucleon/uranium_nucleon.animation.json"
+      ],
+      "textures": [
+        "uranium/nucleon/texture__nucleon.png",
+        "uranium/nucleon/nucleon_shiny.png",
+        "uranium/nucleon/nucleon_alpha.png",
+        "uranium/nucleon/nucleon.png"
+      ],
+      "sounds": [
+        "uranium/nucleon/nucleon_cry.ogg"
+      ]
+    }
+  ]
+}
