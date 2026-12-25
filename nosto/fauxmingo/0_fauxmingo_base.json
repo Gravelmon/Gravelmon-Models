@@ -4,9 +4,9 @@
   "variations": [
     {
       "aspects": [],
-      "model": "cobblemon:cutout_gravelmon_49_by_74.geo",
-      "poser": "cobblemon:cutout_gravelmon_49_by_74",
-      "texture": "cobblemon:textures/pokemon/nosto/fauxmingo.png",
+      "poser": "cobblemon:nosto_fauxmingo",
+      "model": "cobblemon:nosto_fauxmingo.geo",
+      "texture": "cobblemon:textures/pokemon/nosto/fauxmingo/fauxmingo.png",
       "layers": [
         {
           "name": "emissive"
@@ -31,6 +31,24 @@
         },
         {
           "texture": "cobblemon:textures/empty_texture.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/nosto/fauxmingo/fauxmingo_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/nosto/fauxmingo/fauxmingo_alpha.png",
+          "emissive": true
         }
       ]
     }

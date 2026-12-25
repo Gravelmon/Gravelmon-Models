@@ -1,6 +1,12 @@
 {
   "files": {
     "0_fauxmingo_base.json": "assets/cobblemon/bedrock/species/nosto/0_fauxmingo_base.json",
-    "fauxmingo.png": "assets/cobblemon/textures/pokemon/nosto/fauxmingo.png"
+    "fauxmingo.png": "assets/cobblemon/textures/pokemon/nosto/fauxmingo.png",
+    "fauxmingo_alpha.png": "assets/cobblemon/textures/pokemon/nosto/fauxmingo/fauxmingo_alpha.png",
+    "fauxmingo_shiny.png": "assets/cobblemon/textures/pokemon/nosto/fauxmingo/fauxmingo_shiny.png",
+    "nosto_fauxmingo.animation.json": "assets/cobblemon/bedrock/pokemon/animations/nosto_fauxmingo.animation.json",
+    "nosto_fauxmingo.geo.json": "assets/cobblemon/bedrock/pokemon/models/nosto_fauxmingo.geo.json",
+    "nosto_fauxmingo.json": "assets/cobblemon/bedrock/pokemon/posers/nosto_fauxmingo.json",
+    "texture__fauxmingo.png": "assets/cobblemon/textures/pokemon/nosto/fauxmingo/fauxmingo.png"
   }
 }
