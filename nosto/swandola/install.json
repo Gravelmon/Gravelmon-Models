@@ -1,6 +1,12 @@
 {
   "files": {
     "0_swandola_base.json": "assets/cobblemon/bedrock/species/nosto/0_swandola_base.json",
-    "swandola.png": "assets/cobblemon/textures/pokemon/nosto/swandola.png"
+    "nosto_swandola.animation.json": "assets/cobblemon/bedrock/pokemon/animations/nosto_swandola.animation.json",
+    "nosto_swandola.geo.json": "assets/cobblemon/bedrock/pokemon/models/nosto_swandola.geo.json",
+    "nosto_swandola.json": "assets/cobblemon/bedrock/pokemon/posers/nosto_swandola.json",
+    "swandola.png": "assets/cobblemon/textures/pokemon/nosto/swandola.png",
+    "swandola_alpha.png": "assets/cobblemon/textures/pokemon/nosto/swandola/swandola_alpha.png",
+    "swandola_shiny.png": "assets/cobblemon/textures/pokemon/nosto/swandola/swandola_shiny.png",
+    "texture__swandola.png": "assets/cobblemon/textures/pokemon/nosto/swandola/swandola.png"
   }
 }

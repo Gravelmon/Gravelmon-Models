@@ -1,0 +1,124 @@
+{
+  "portraitScale": 1,
+  "portraitTranslation": [
+    0,
+    0,
+    0
+  ],
+  "profileScale": 1,
+  "profileTranslation": [
+    0,
+    0,
+    0
+  ],
+  "rootBone": "swandola",
+  "poses": {
+    "standing": {
+      "isBattle": false,
+      "poseTypes": [
+        "stand",
+        "none",
+        "portrait",
+        "profile"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_swandola', 'blink')"
+      ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')"
+      },
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('nosto_swandola', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "walk"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_swandola', 'blink')"
+      ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')"
+      },
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('nosto_swandola', 'ground_walk')"
+      ]
+    },
+    "swim": {
+      "poseTypes": [
+        "swim"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_swandola', 'blink')"
+      ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')",
+        "recoil": "q.bedrock_stateful('nosto_swandola', 'water_recoil')",
+        "faint": "q.bedrock_primary('nosto_swandola', 'water_faint', q.curve('one'))"
+      },
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('nosto_swandola', 'water_swim')"
+      ]
+    },
+    "float": {
+      "poseTypes": [
+        "float"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_swandola', 'blink')"
+      ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')",
+        "recoil": "q.bedrock_stateful('nosto_swandola', 'water_recoil')",
+        "faint": "q.bedrock_primary('nosto_swandola', 'water_faint', q.curve('one'))"
+      },
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('nosto_swandola', 'water_idle')"
+      ]
+    },
+    "battle-standing": {
+      "isBattle": true,
+      "poseTypes": [
+        "stand"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('nosto_swandola', 'blink')"
+      ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('nosto_swandola', 'physical')",
+        "special": "q.bedrock_stateful('nosto_swandola', 'special')",
+        "status": "q.bedrock_stateful('nosto_swandola', 'status')"
+      },
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('nosto_swandola', 'battle_idle')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('nosto_swandola', 'sleep')"
+      ]
+    }
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('nosto_swandola', 'cry')",
+    "recoil": "q.bedrock_stateful('nosto_swandola', 'recoil')",
+    "faint": "q.bedrock_primary('nosto_swandola', 'faint', q.curve('one'))"
+  }
+}
