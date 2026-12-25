@@ -1,47 +1,94 @@
 {
-  "portraitScale": 1.81,
+  "portraitScale": 0.79,
   "portraitTranslation": [
-    -0.61,
-    -0.23,
+    0.07,
+    0.38,
     0
   ],
-  "profileScale": 0.8,
+  "profileScale": 0.62,
   "profileTranslation": [
-    0,
-    0.55,
+    -0.08,
+    0.83,
     0
   ],
+  "rootBone": "nucleon",
   "poses": {
     "standing": {
       "isBattle": false,
       "poseTypes": [
         "stand",
+        "none",
         "portrait",
         "profile",
-        "none"
+        "float"
       ],
       "quirks": [
-        "q.bedrock_quirk('umbreon', 'blink')"
+        "q.bedrock_quirk('uranium_nucleon', 'blink')"
       ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('uranium_nucleon', 'physical')",
+        "special": "q.bedrock_stateful('uranium_nucleon', 'special')"
+      },
       "animations": [
-        "q.bedrock('umbreon', 'ground_idle')"
+        "q.look('head')",
+        "q.bedrock('uranium_nucleon', 'ground_idle')"
       ]
     },
     "walking": {
+      "condition": "!q.is_sprinting",
       "poseTypes": [
         "walk",
         "swim"
       ],
       "quirks": [
-        "q.bedrock_quirk('umbreon', 'blink')"
+        "q.bedrock_quirk('uranium_nucleon', 'blink')"
       ],
       "animations": [
-        "q.bedrock('umbreon', 'ground_idle')",
-        "q.quadruped_walk(0.66, 1.4, 'leg_front_left', 'leg_front_right', 'leg_back_left', 'leg_back_right')"
+        "q.look('head')",
+        "q.bedrock('uranium_nucleon', 'ground_walk')"
+      ]
+    },
+    "battle-standing": {
+      "isBattle": true,
+      "poseTypes": [
+        "stand"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('uranium_nucleon', 'blink')"
+      ],
+      "namedAnimations": {
+        "physical": "q.bedrock_stateful('uranium_nucleon', 'physical')",
+        "special": "q.bedrock_stateful('uranium_nucleon', 'special')"
+      },
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('uranium_nucleon', 'battle_idle')"
+      ]
+    },
+    "running": {
+      "condition": "q.is_sprinting",
+      "poseTypes": [
+        "walk"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('uranium_nucleon', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('uranium_nucleon', 'ground_run')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('uranium_nucleon', 'sleep')"
       ]
     }
   },
   "animations": {
-    "cry": "q.bedrock_stateful('umbreon', 'cry')"
+    "cry": "q.bedrock_stateful('uranium_nucleon', 'cry')",
+    "faint": "q.bedrock_primary('uranium_nucleon', 'faint', q.curve('one'))"
   }
 }
