@@ -1,0 +1,37 @@
+{
+  "game": "pokemon",
+  "pokemon": "lugia",
+  "entries": [
+    {
+      "formAspects": [
+        "aromian"
+      ],
+      "inheritsFrom": {
+        "pokemon": "lugia",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-27T16:58:59.934Z",
+      "models": [
+        "aroma/aromianlugia/aroma_aromianlugia.geo.json"
+      ],
+      "animations": [
+        "aroma/aromianlugia/aroma_aromianlugia.animation.json"
+      ],
+      "textures": [
+        "aroma/aromianlugia/lugia_aromian.png",
+        "aroma/aromianlugia/lugia_aromian_alpha.png",
+        "aroma/aromianlugia/lugia_aromian_shiny.png",
+        "aroma/aromianlugia/aromianlugia.png"
+      ],
+      "sounds": []
+    }
+  ]
+}

@@ -1,6 +1,12 @@
 {
   "files": {
     "190_lugia_aromian.json": "assets/cobblemon/bedrock/species/additional_forms/190_lugia_aromian.json",
-    "aromianlugia.png": "assets/cobblemon/textures/pokemon/aroma/aromianlugia.png"
+    "aroma_aromianlugia.animation.json": "assets/cobblemon/bedrock/pokemon/animations/aroma_aromianlugia.animation.json",
+    "aroma_aromianlugia.geo.json": "assets/cobblemon/bedrock/pokemon/models/aroma_aromianlugia.geo.json",
+    "aroma_aromianlugia.json": "assets/cobblemon/bedrock/pokemon/posers/aroma_aromianlugia.json",
+    "aromianlugia.png": "assets/cobblemon/textures/pokemon/aroma/aromianlugia.png",
+    "lugia_aromian.png": "assets/cobblemon/textures/pokemon/aroma/aromianlugia/lugia_aromian.png",
+    "lugia_aromian_alpha.png": "assets/cobblemon/textures/pokemon/aroma/aromianlugia/lugia_aromian_alpha.png",
+    "lugia_aromian_shiny.png": "assets/cobblemon/textures/pokemon/aroma/aromianlugia/lugia_aromian_shiny.png"
   }
 }
