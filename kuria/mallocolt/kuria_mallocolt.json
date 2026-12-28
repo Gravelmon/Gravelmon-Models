@@ -1,0 +1,58 @@
+{
+  "portraitScale": 1.44,
+  "portraitTranslation": [
+    -0.11,
+    0.4,
+    0
+  ],
+  "profileScale": 1,
+  "profileTranslation": [
+    0,
+    0.25,
+    0
+  ],
+  "headBone": "head_angle",
+  "rootBone": "mallocolt",
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "stand",
+        "none",
+        "portrait",
+        "profile",
+        "float"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('kuria_mallocolt', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('kuria_mallocolt', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "walk",
+        "swim"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('kuria_mallocolt', 'blink')"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('kuria_mallocolt', 'ground_walk')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "sleep"
+      ],
+      "animations": [
+        "q.bedrock('kuria_mallocolt', 'sleep')"
+      ]
+    }
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('kuria_mallocolt', 'cry')"
+  }
+}
