@@ -1,6 +1,12 @@
 {
   "files": {
     "0_mallocolt_base.json": "assets/cobblemon/bedrock/species/kuria/0_mallocolt_base.json",
-    "mallocolt.png": "assets/cobblemon/textures/pokemon/kuria/mallocolt.png"
+    "kuria_mallocolt.animation.json": "assets/cobblemon/bedrock/pokemon/animations/kuria_mallocolt.animation.json",
+    "kuria_mallocolt.geo.json": "assets/cobblemon/bedrock/pokemon/models/kuria_mallocolt.geo.json",
+    "kuria_mallocolt.json": "assets/cobblemon/bedrock/pokemon/posers/kuria_mallocolt.json",
+    "mallocolt.png": "assets/cobblemon/textures/pokemon/kuria/mallocolt.png",
+    "mallocolt_alpha.png": "assets/cobblemon/textures/pokemon/kuria/mallocolt/mallocolt_alpha.png",
+    "mallocolt_shiny.png": "assets/cobblemon/textures/pokemon/kuria/mallocolt/mallocolt_shiny.png",
+    "texture__mallocolt.png": "assets/cobblemon/textures/pokemon/kuria/mallocolt/mallocolt.png"
   }
 }
