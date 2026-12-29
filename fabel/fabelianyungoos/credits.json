@@ -1,0 +1,38 @@
+{
+  "game": "pokemon",
+  "pokemon": "yungoos",
+  "entries": [
+    {
+      "formAspects": [
+        "fabelian"
+      ],
+      "inheritsFrom": {
+        "pokemon": "yungoos",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-29T12:21:50.978Z",
+      "models": [
+        "fabel/fabelianyungoos/fabel_fabelianyungoos.geo.json"
+      ],
+      "animations": [
+        "fabel/fabelianyungoos/fabel_fabelianyungoos.animation.json"
+      ],
+      "textures": [
+        "fabel/fabelianyungoos/yungoos_forman.png",
+        "fabel/fabelianyungoos/yungoos_forman_alpha.png",
+        "fabel/fabelianyungoos/yungoos_forman_radiant.png",
+        "fabel/fabelianyungoos/yungoos_forman_shiny.png",
+        "fabel/fabelianyungoos/fabelianyungoos.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
