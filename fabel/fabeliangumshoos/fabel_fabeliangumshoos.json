@@ -1,0 +1,64 @@
+{
+  "portraitScale": 1.69,
+  "portraitTranslation": [
+    -0.61,
+    1.13,
+    0
+  ],
+  "profileScale": 0.55,
+  "profileTranslation": [
+    0.07,
+    0.99,
+    0
+  ],
+  "rootBone": "gumshoos",
+  "poses": {
+    "standing": {
+      "isBattle": false,
+      "poseTypes": [
+        "stand",
+        "none",
+        "float",
+        "portrait",
+        "profile"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('fabel_fabeliangumshoos', 'blink')"
+      ],
+      "animations": [
+        "q.look('head_ai', 1, 1, 0, -45, 5, -5)",
+        "q.bedrock('fabel_fabeliangumshoos', 'ground_idle')"
+      ]
+    },
+    "battle-standing": {
+      "isBattle": true,
+      "poseTypes": [
+        "stand"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('fabel_fabeliangumshoos', 'blink')"
+      ],
+      "animations": [
+        "q.look('head_ai', 1, 1, 0, -45, 5, -5)",
+        "q.bedrock('fabel_fabeliangumshoos', 'battle_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "walk",
+        "swim"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('fabel_fabeliangumshoos', 'blink')"
+      ],
+      "animations": [
+        "q.look('head_ai', 1, 1, 0, -45, 5, -5)",
+        "q.bedrock('fabel_fabeliangumshoos', 'ground_walk')"
+      ]
+    }
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('fabel_fabeliangumshoos', 'cry')",
+    "recoil": "q.bedrock_stateful('fabel_fabeliangumshoos', 'recoil')"
+  }
+}

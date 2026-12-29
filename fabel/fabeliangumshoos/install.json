@@ -1,6 +1,13 @@
 {
   "files": {
     "187_gumshoos_fabelian.json": "assets/cobblemon/bedrock/species/additional_forms/187_gumshoos_fabelian.json",
-    "fabeliangumshoos.png": "assets/cobblemon/textures/pokemon/fabel/fabeliangumshoos.png"
+    "fabel_fabeliangumshoos.animation.json": "assets/cobblemon/bedrock/pokemon/animations/fabel_fabeliangumshoos.animation.json",
+    "fabel_fabeliangumshoos.geo.json": "assets/cobblemon/bedrock/pokemon/models/fabel_fabeliangumshoos.geo.json",
+    "fabel_fabeliangumshoos.json": "assets/cobblemon/bedrock/pokemon/posers/fabel_fabeliangumshoos.json",
+    "fabeliangumshoos.png": "assets/cobblemon/textures/pokemon/fabel/fabeliangumshoos.png",
+    "gumshoos_forman.png": "assets/cobblemon/textures/pokemon/fabel/fabeliangumshoos/gumshoos_forman.png",
+    "gumshoos_forman_alpha.png": "assets/cobblemon/textures/pokemon/fabel/fabeliangumshoos/gumshoos_forman_alpha.png",
+    "gumshoos_forman_radiant.png": "assets/cobblemon/gumshoos_forman_radiant.png",
+    "gumshoos_forman_shiny.png": "assets/cobblemon/textures/pokemon/fabel/fabeliangumshoos/gumshoos_forman_shiny.png"
   }
 }
