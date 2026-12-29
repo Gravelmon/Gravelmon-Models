@@ -1,6 +1,13 @@
 {
   "files": {
     "187_yungoos_fabelian.json": "assets/cobblemon/bedrock/species/additional_forms/187_yungoos_fabelian.json",
-    "fabelianyungoos.png": "assets/cobblemon/textures/pokemon/fabel/fabelianyungoos.png"
+    "fabel_fabelianyungoos.animation.json": "assets/cobblemon/bedrock/pokemon/animations/fabel_fabelianyungoos.animation.json",
+    "fabel_fabelianyungoos.geo.json": "assets/cobblemon/bedrock/pokemon/models/fabel_fabelianyungoos.geo.json",
+    "fabel_fabelianyungoos.json": "assets/cobblemon/bedrock/pokemon/posers/fabel_fabelianyungoos.json",
+    "fabelianyungoos.png": "assets/cobblemon/textures/pokemon/fabel/fabelianyungoos.png",
+    "yungoos_forman.png": "assets/cobblemon/textures/pokemon/fabel/fabelianyungoos/yungoos_forman.png",
+    "yungoos_forman_alpha.png": "assets/cobblemon/textures/pokemon/fabel/fabelianyungoos/yungoos_forman_alpha.png",
+    "yungoos_forman_radiant.png": "assets/cobblemon/yungoos_forman_radiant.png",
+    "yungoos_forman_shiny.png": "assets/cobblemon/textures/pokemon/fabel/fabelianyungoos/yungoos_forman_shiny.png"
   }
 }
