@@ -1,0 +1,38 @@
+{
+  "game": "pokemon",
+  "pokemon": "gumshoos",
+  "entries": [
+    {
+      "formAspects": [
+        "fabelian"
+      ],
+      "inheritsFrom": {
+        "pokemon": "gumshoos",
+        "game": "pokemon"
+      },
+      "contributor": {
+        "login": "DreinDriu"
+      },
+      "contributors": [
+        {
+          "login": "DreinDriu"
+        }
+      ],
+      "submittedAt": "2026-12-29T12:31:02.601Z",
+      "models": [
+        "fabel/fabeliangumshoos/fabel_fabeliangumshoos.geo.json"
+      ],
+      "animations": [
+        "fabel/fabeliangumshoos/fabel_fabeliangumshoos.animation.json"
+      ],
+      "textures": [
+        "fabel/fabeliangumshoos/gumshoos_forman.png",
+        "fabel/fabeliangumshoos/gumshoos_forman_alpha.png",
+        "fabel/fabeliangumshoos/gumshoos_forman_radiant.png",
+        "fabel/fabeliangumshoos/gumshoos_forman_shiny.png",
+        "fabel/fabeliangumshoos/fabeliangumshoos.png"
+      ],
+      "sounds": []
+    }
+  ]
+}
